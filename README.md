@@ -1,61 +1,200 @@
-# <Agent ID> · <Agent name>
+# SVC-10 | Coaching Institute Demo Class Lead Follow-up Agent
 
-> One line: what this agent does and who it helps.
+An AI-powered lead management and follow-up assistant designed to help coaching institutes respond to student enquiries, manage demo-class bookings, and improve student enrolment.
 
-Built in the **Ziro.digital 20-Day Agent Internship**.
+Built as part of the Ziro.digital 20-Day AI Agent Internship.
 
-## Who uses it
-<Who the users are and the problem they face today. Full detail in PROBLEM.md.>
+## Problem Statement
 
-## What it does
-- <Thing 1>
-- <Thing 2>
-- <Thing 3>
+Coaching institutes receive student enquiries through advertisements, websites, and other communication channels. However, delayed responses, missed follow-ups, and manual lead management can result in losing potential students.
 
-## How it works
-<Short explanation + the graph diagram from DESIGN.md.>
+This project aims to automate the initial student engagement and follow-up process while keeping admissions counsellors involved in important decisions.
 
+## Target Users
+
+- Coaching institute admissions counsellors.
+- Admission and sales teams.
+- Coaching institute administrators.
+
+## Project Objectives
+
+1. Respond to student enquiries quickly.
+2. Provide accurate course information.
+3. Help students find suitable demo-class slots.
+4. Support demo-class booking.
+5. Automate follow-up communication.
+6. Track student enquiry and enrolment status.
+7. Keep human approval for important outgoing actions.
+
+## Proposed Agent Workflow
+
+1. Receive a student enquiry.
+2. Understand the student's requirements.
+3. Retrieve relevant course information.
+4. Check demo-class availability.
+5. Prepare a demo booking or follow-up action.
+6. Request human approval before sending important messages.
+7. Execute the approved action.
+8. Maintain student interaction history.
+
+## Current Implementation
+
+The repository currently provides a starter LangGraph agent framework with:
+
+- LangGraph-based agent orchestration.
+- Agent state management.
+- Offline rule-based LLM for testing.
+- Tool calling functionality.
+- Human approval workflow for risky actions.
+- JSON-based sample records.
+- FastAPI endpoints.
+- Pytest-based automated tests.
+- Basic conversation evaluations.
+
+The current tools are demonstration implementations and will be customized for coaching institute operations during development.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| LangGraph | Agent workflow orchestration |
+| LangChain | LLM and tool integration |
+| Gemini / Groq | Planned LLM integration |
+| FastAPI | Backend API |
+| JSON | Initial sample data storage |
+| Pytest | Automated testing |
+| Docker | Containerization |
+
+## Project Structure
+
+```text
+app/
+    api.py
+    graph.py
+    llm.py
+    state.py
+    prompts/
+    tools/
+
+config/
+data/
+evals/
+scripts/
+tests/
+
+.env.example
+requirements.txt
+README.md
+PROBLEM.md
+DESIGN.md
+DATA_SCHEMA.md
+DATA_CARD.md
+EVALS.md
+ADOPTION.md
+Dockerfile
+docker-compose.yml
 ```
-START -> agent -> (tool call?) -> approval -> tools -> agent -> END
-```
 
-## Run it
+## Local Setup
+
+### 1. Clone the repository
+
 ```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env            # add your model + key (optional: works offline without)
-python scripts/generate_data.py --rows 200
-python -m app.graph             # chat in the terminal
-uvicorn app.api:app --reload    # or run the API on http://localhost:8000
+git clone https://github.com/ziro-Internship/svc-10-coaching-institute-demo-class-lead-follow-up-agent.git
 ```
 
-## Tests and evals
+### 2. Enter the project directory
+
+```bash
+cd svc-10-coaching-institute-demo-class-lead-follow-up-agent
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate the environment
+
+Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Configure environment variables
+
+```bash
+Copy-Item .env.example .env
+```
+
+### 7. Generate sample data
+
+```bash
+python scripts/generate_data.py --rows 200
+```
+
+### 8. Run the agent
+
+```bash
+python -m app.graph
+```
+
+### 9. Run the API
+
+```bash
+uvicorn app.api:app --reload
+```
+
+API documentation:
+
+http://localhost:8000/docs
+
+## Testing
+
+Run automated tests:
+
 ```bash
 pytest -q
-python evals/run_evals.py       # writes evals/report.md
 ```
 
-## Deploy
+Run conversation evaluations:
+
 ```bash
-docker compose up --build
+python evals/run_evals.py
 ```
-Live demo: <link> · Demo video: <link>
 
-## Repo map
-| Path | What | Day |
-|---|---|---|
-| `PROBLEM.md` | Users, pain, user stories | 2 |
-| `DATA_SCHEMA.md` | Tables, fields, sample rows | 3 |
-| `scripts/generate_data.py`, `data/`, `DATA_CARD.md` | Synthetic data | 4 |
-| `DESIGN.md` | Graph diagram, state, tools, approvals | 5 |
-| `app/tools/` + `tests/` | Tools with tests | 6-7 |
-| `app/prompts/`, `app/llm.py` | Prompts and model | 8 |
-| `app/graph.py`, `app/state.py` | The agent graph | 9-11 |
-| `app/api.py` | Channel / API | 12 |
-| `EVALS.md`, `evals/` | Test conversations and pass rate | 14-15 |
-| `Dockerfile`, `docker-compose.yml` | Deploy | 16 |
-| `ADOPTION.md`, `config/client.yaml` | Adoption kit | 17 |
+## Development Roadmap
 
-## Rules
-- Never commit `.env`, API keys or real people's data.
-- Risky actions (messages, payments) wait for a human "yes".
+The planned improvements include:
+
+- Coaching institute-specific course information retrieval.
+- Student lead management.
+- Demo-class availability checking.
+- Demo-class booking.
+- Automated follow-up scheduling.
+- Student conversation history.
+- WhatsApp integration.
+- Lead qualification and tracking.
+- Admissions counsellor approval workflow.
+- Lead conversion analytics.
+
+## Human-in-the-Loop
+
+Important outgoing communication should require human approval before execution.
+
+The agent should not invent course details, fees, availability, or student information.
+
+## Development Status
+
+Initial project setup and starter agent architecture review.
+
+The coaching institute-specific features will be implemented progressively during the internship.
