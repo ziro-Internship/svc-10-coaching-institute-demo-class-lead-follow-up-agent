@@ -1,11 +1,6 @@
-"""The agent graph (Days 5, 9-11).
 
-    START -> agent -> (tool call?) -> approval -> tools -> agent -> ... -> END
+"""LangGraph workflow for the coaching institute agent."""
 
-- agent:    the LLM reads the chat and either answers or asks for a tool.
-- approval: risky tools (NEEDS_APPROVAL) stop here until state["approved"] is True.
-- tools:    runs the tool and gives the result back to the agent.
-"""
 from pathlib import Path
 
 from langchain_core.messages import AIMessage, SystemMessage
@@ -17,58 +12,188 @@ from app.llm import get_llm
 from app.state import AgentState
 from app.tools import NEEDS_APPROVAL, TOOLS
 
-SYSTEM_PROMPT = (Path(__file__).parent / "prompts" / "system.md").read_text(encoding="utf-8")
+
+SYSTEM_PROMPT = (
+    Path(__file__).parent
+    / "prompts"
+    / "system.md"
+).read_text(encoding="utf-8")
 
 
 def build_graph(llm=None, checkpointer=None):
+
+    # Initialize the LLM and connect available tools.
     model = (llm or get_llm()).bind_tools(TOOLS)
 
+    # NODE 1: Agent reasoning
     def agent(state: AgentState):
-        reply = model.invoke([SystemMessage(content=SYSTEM_PROMPT), *state["messages"]])
-        return {"messages": [reply]}
 
-    def after_agent(state: AgentState):
-        last = state["messages"][-1]
-        return "approval" if isinstance(last, AIMessage) and last.tool_calls else END
+        try:
+            reply = model.invoke([
+                SystemMessage(content=SYSTEM_PROMPT),
+                *state["messages"]
+            ])
 
+            return {
+                "messages": [reply],
+                "route_status": (
+                    "tool_requested"
+                    if reply.tool_calls
+                    else "completed"
+                ),
+                "last_error": None
+            }
+
+        except Exception as error:
+            return {
+                "route_status": "error",
+                "last_error": str(error),
+                "messages": [
+                    AIMessage(
+                        content="I encountered an error. "
+                        "Please contact an admissions counsellor."
+                    )
+                ]
+            }
+
+    # NODE 2: Check whether tools are requested.
+    def route_after_agent(state: AgentState):
+
+        if state.get("route_status") == "error":
+            return END
+
+        last_message = state["messages"][-1]
+
+        if (
+            isinstance(last_message, AIMessage)
+            and last_message.tool_calls
+        ):
+            return "approval"
+
+        return END
+
+    # NODE 3: Human approval check.
     def approval(state: AgentState):
-        calls = state["messages"][-1].tool_calls
-        risky = [c for c in calls if c["name"] in NEEDS_APPROVAL]
-        if risky and not state.get("approved"):
-            return {"pending_action": risky[0]}
-        return {"pending_action": None, "approved": False}
 
-    def after_approval(state: AgentState):
-        return END if state.get("pending_action") else "tools"
+        last_message = state["messages"][-1]
 
-    g = StateGraph(AgentState)
-    g.add_node("agent", agent)
-    g.add_node("approval", approval)
-    g.add_node("tools", ToolNode(TOOLS))
-    g.add_edge(START, "agent")
-    g.add_conditional_edges("agent", after_agent, ["approval", END])
-    g.add_conditional_edges("approval", after_approval, ["tools", END])
-    g.add_edge("tools", "agent")
-    return g.compile(checkpointer=checkpointer or MemorySaver())
+        tool_calls = last_message.tool_calls
+
+        risky_calls = [
+            call
+            for call in tool_calls
+            if call["name"] in NEEDS_APPROVAL
+        ]
+
+        if risky_calls and not state.get("approved", False):
+
+            return {
+                "pending_action": risky_calls[0],
+                "route_status": "waiting_for_approval"
+            }
+
+        return {
+            "pending_action": None,
+            "approved": False,
+            "route_status": "executing_tools"
+        }
+
+    # NODE 4: Decide whether to wait or execute.
+    def route_after_approval(state: AgentState):
+
+        if state.get("pending_action"):
+            return END
+
+        return "tools"
+
+    # Create LangGraph state machine.
+    workflow = StateGraph(AgentState)
+
+    workflow.add_node("agent", agent)
+    workflow.add_node("approval", approval)
+    workflow.add_node("tools", ToolNode(TOOLS))
+
+    # Define graph entry.
+    workflow.add_edge(START, "agent")
+
+    # Agent -> Approval or END.
+    workflow.add_conditional_edges(
+        "agent",
+        route_after_agent,
+        ["approval", END]
+    )
+
+    # Approval -> Tools or END.
+    workflow.add_conditional_edges(
+        "approval",
+        route_after_approval,
+        ["tools", END]
+    )
+
+    # Tool execution -> Agent.
+    workflow.add_edge("tools", "agent")
+
+    # Compile with memory checkpointing.
+    return workflow.compile(
+        checkpointer=checkpointer or MemorySaver()
+    )
 
 
 if __name__ == "__main__":
+
     from dotenv import load_dotenv
     from langchain_core.messages import HumanMessage
 
     load_dotenv()
+
     graph = build_graph()
-    config = {"configurable": {"thread_id": "cli"}}
-    print("Type a message (Ctrl+C to stop).")
+
+    config = {
+        "configurable": {
+            "thread_id": "coaching-agent"
+        }
+    }
+
+    print("Coaching Institute AI Agent Started")
+
     while True:
-        out = graph.invoke({"messages": [HumanMessage(content=input("> "))]}, config)
-        if out.get("pending_action"):
-            print(f"Needs your approval: {out['pending_action']}")
-            if input("Approve? (y/n) ").strip().lower() == "y":
-                graph.update_state(config, {"approved": True}, as_node="agent")
-                out = graph.invoke(None, config)
+
+        user_input = input("\nStudent: ")
+
+        if user_input.lower() in ["exit", "quit"]:
+            break
+
+        result = graph.invoke(
+            {
+                "messages": [
+                    HumanMessage(content=user_input)
+                ]
+            },
+            config
+        )
+
+        if result.get("pending_action"):
+
+            print("\nHuman approval required:")
+            print(result["pending_action"])
+
+            decision = input(
+                "Approve action? (yes/no): "
+            ).strip().lower()
+
+            if decision == "yes":
+
+                graph.update_state(
+                    config,
+                    {"approved": True},
+                    as_node="agent"
+                )
+
+                result = graph.invoke(None, config)
+
             else:
-                graph.update_state(config, {"pending_action": None})
-                print("Okay, cancelled.")
+
+                print("Action cancelled.")
                 continue
-        print(out["messages"][-1].content)
+
+        print("\nAgent:", result["messages"][-1].content)
