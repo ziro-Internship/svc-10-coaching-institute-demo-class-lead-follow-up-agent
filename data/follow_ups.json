@@ -1,0 +1,2702 @@
+[
+  {
+    "followup_id": "FUP0001",
+    "lead_id": "LED0001",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-20T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0002",
+    "lead_id": "LED0002",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-15T14:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-15T15:31:00"
+  },
+  {
+    "followup_id": "FUP0003",
+    "lead_id": "LED0003",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-31T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0004",
+    "lead_id": "LED0004",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-23T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0005",
+    "lead_id": "LED0005",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-28T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0006",
+    "lead_id": "LED0006",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-28T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0007",
+    "lead_id": "LED0007",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-26T09:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0008",
+    "lead_id": "LED0008",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-23T16:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0009",
+    "lead_id": "LED0009",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-09T16:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-09T17:10:00"
+  },
+  {
+    "followup_id": "FUP0010",
+    "lead_id": "LED0010",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-23T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0011",
+    "lead_id": "LED0011",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-14T10:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-14T11:48:00"
+  },
+  {
+    "followup_id": "FUP0012",
+    "lead_id": "LED0012",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-09T16:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-09T17:38:00"
+  },
+  {
+    "followup_id": "FUP0013",
+    "lead_id": "LED0013",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-10T15:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-10T16:45:00"
+  },
+  {
+    "followup_id": "FUP0014",
+    "lead_id": "LED0014",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-09T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0015",
+    "lead_id": "LED0015",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-13T16:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-13T16:41:00"
+  },
+  {
+    "followup_id": "FUP0016",
+    "lead_id": "LED0016",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-21T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0017",
+    "lead_id": "LED0017",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-29T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0018",
+    "lead_id": "LED0018",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-31T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0019",
+    "lead_id": "LED0019",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-18T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0020",
+    "lead_id": "LED0020",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-08T11:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-08T13:06:00"
+  },
+  {
+    "followup_id": "FUP0021",
+    "lead_id": "LED0021",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-10T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-10T14:54:00"
+  },
+  {
+    "followup_id": "FUP0022",
+    "lead_id": "LED0022",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-13T16:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": "2026-12-13T16:18:00"
+  },
+  {
+    "followup_id": "FUP0023",
+    "lead_id": "LED0023",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-08T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0024",
+    "lead_id": "LED0024",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-21T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0025",
+    "lead_id": "LED0025",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-07T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-07T18:00:00"
+  },
+  {
+    "followup_id": "FUP0026",
+    "lead_id": "LED0026",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-22T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0027",
+    "lead_id": "LED0027",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-12T11:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-12T12:21:00"
+  },
+  {
+    "followup_id": "FUP0028",
+    "lead_id": "LED0028",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-17T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0029",
+    "lead_id": "LED0029",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-26T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0030",
+    "lead_id": "LED0030",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-17T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0031",
+    "lead_id": "LED0031",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-11T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0032",
+    "lead_id": "LED0032",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-17T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0033",
+    "lead_id": "LED0033",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-13T18:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-13T20:01:00"
+  },
+  {
+    "followup_id": "FUP0034",
+    "lead_id": "LED0034",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-29T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0035",
+    "lead_id": "LED0035",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-31T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0036",
+    "lead_id": "LED0036",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-25T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0037",
+    "lead_id": "LED0037",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-07T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-07T17:23:00"
+  },
+  {
+    "followup_id": "FUP0038",
+    "lead_id": "LED0038",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-28T09:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0039",
+    "lead_id": "LED0039",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-31T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0040",
+    "lead_id": "LED0040",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-11T09:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-11T10:44:00"
+  },
+  {
+    "followup_id": "FUP0041",
+    "lead_id": "LED0041",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-18T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0042",
+    "lead_id": "LED0042",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-28T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0043",
+    "lead_id": "LED0043",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-19T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0044",
+    "lead_id": "LED0044",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-19T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0045",
+    "lead_id": "LED0045",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-24T09:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0046",
+    "lead_id": "LED0046",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-13T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0047",
+    "lead_id": "LED0047",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-31T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0048",
+    "lead_id": "LED0048",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-16T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0049",
+    "lead_id": "LED0049",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-12T11:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": "2026-12-12T11:59:00"
+  },
+  {
+    "followup_id": "FUP0050",
+    "lead_id": "LED0050",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-24T13:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0051",
+    "lead_id": "LED0051",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-25T13:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0052",
+    "lead_id": "LED0052",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-21T11:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0053",
+    "lead_id": "LED0053",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-17T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0054",
+    "lead_id": "LED0054",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-28T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0055",
+    "lead_id": "LED0055",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-24T14:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0056",
+    "lead_id": "LED0056",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-23T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0057",
+    "lead_id": "LED0057",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-09T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-09T18:13:00"
+  },
+  {
+    "followup_id": "FUP0058",
+    "lead_id": "LED0058",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-09T14:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0059",
+    "lead_id": "LED0059",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-17T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0060",
+    "lead_id": "LED0060",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-31T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0061",
+    "lead_id": "LED0061",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-31T09:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0062",
+    "lead_id": "LED0062",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-21T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0063",
+    "lead_id": "LED0063",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-28T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0064",
+    "lead_id": "LED0064",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-19T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0065",
+    "lead_id": "LED0065",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-23T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0066",
+    "lead_id": "LED0066",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-08T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-08T13:15:00"
+  },
+  {
+    "followup_id": "FUP0067",
+    "lead_id": "LED0067",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-12T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-12T17:31:00"
+  },
+  {
+    "followup_id": "FUP0068",
+    "lead_id": "LED0068",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-28T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0069",
+    "lead_id": "LED0069",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-24T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0070",
+    "lead_id": "LED0070",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-07T16:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-07T16:44:00"
+  },
+  {
+    "followup_id": "FUP0071",
+    "lead_id": "LED0071",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-12T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-12T13:34:00"
+  },
+  {
+    "followup_id": "FUP0072",
+    "lead_id": "LED0072",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-20T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0073",
+    "lead_id": "LED0073",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-20T14:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0074",
+    "lead_id": "LED0074",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-28T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0075",
+    "lead_id": "LED0075",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-09T18:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": "2026-12-09T18:14:00"
+  },
+  {
+    "followup_id": "FUP0076",
+    "lead_id": "LED0076",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-23T10:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0077",
+    "lead_id": "LED0077",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-26T10:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0078",
+    "lead_id": "LED0078",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-19T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0079",
+    "lead_id": "LED0079",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-12T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-12T17:55:00"
+  },
+  {
+    "followup_id": "FUP0080",
+    "lead_id": "LED0080",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-16T11:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-16T13:16:00"
+  },
+  {
+    "followup_id": "FUP0081",
+    "lead_id": "LED0081",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-07T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-07T17:05:00"
+  },
+  {
+    "followup_id": "FUP0082",
+    "lead_id": "LED0082",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-26T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0083",
+    "lead_id": "LED0083",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-13T14:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-13T15:27:00"
+  },
+  {
+    "followup_id": "FUP0084",
+    "lead_id": "LED0084",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-11T11:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-11T12:51:00"
+  },
+  {
+    "followup_id": "FUP0085",
+    "lead_id": "LED0085",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-13T10:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-13T11:17:00"
+  },
+  {
+    "followup_id": "FUP0086",
+    "lead_id": "LED0086",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-31T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0087",
+    "lead_id": "LED0087",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-09T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-09T13:30:00"
+  },
+  {
+    "followup_id": "FUP0088",
+    "lead_id": "LED0088",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-22T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0089",
+    "lead_id": "LED0089",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-28T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0090",
+    "lead_id": "LED0090",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-26T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0091",
+    "lead_id": "LED0091",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-22T16:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0092",
+    "lead_id": "LED0092",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-28T13:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0093",
+    "lead_id": "LED0093",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-25T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0094",
+    "lead_id": "LED0094",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-12T09:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": "2026-12-12T10:03:00"
+  },
+  {
+    "followup_id": "FUP0095",
+    "lead_id": "LED0095",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-15T14:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-15T14:47:00"
+  },
+  {
+    "followup_id": "FUP0096",
+    "lead_id": "LED0096",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-21T16:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0097",
+    "lead_id": "LED0097",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-22T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0098",
+    "lead_id": "LED0098",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-27T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0099",
+    "lead_id": "LED0099",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-11T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-11T18:58:00"
+  },
+  {
+    "followup_id": "FUP0100",
+    "lead_id": "LED0100",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-30T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0101",
+    "lead_id": "LED0101",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-27T09:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0102",
+    "lead_id": "LED0102",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-13T09:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-13T10:44:00"
+  },
+  {
+    "followup_id": "FUP0103",
+    "lead_id": "LED0103",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-27T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0104",
+    "lead_id": "LED0104",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-14T18:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": "2026-12-14T19:39:00"
+  },
+  {
+    "followup_id": "FUP0105",
+    "lead_id": "LED0105",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-09T15:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-09T16:59:00"
+  },
+  {
+    "followup_id": "FUP0106",
+    "lead_id": "LED0106",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-26T11:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0107",
+    "lead_id": "LED0107",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-12T11:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-12T12:06:00"
+  },
+  {
+    "followup_id": "FUP0108",
+    "lead_id": "LED0108",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-08T12:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-08T13:08:00"
+  },
+  {
+    "followup_id": "FUP0109",
+    "lead_id": "LED0109",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-14T09:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": "2026-12-14T10:46:00"
+  },
+  {
+    "followup_id": "FUP0110",
+    "lead_id": "LED0110",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-19T16:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0111",
+    "lead_id": "LED0111",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-08T14:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": "2026-12-08T15:11:00"
+  },
+  {
+    "followup_id": "FUP0112",
+    "lead_id": "LED0112",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-30T13:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0113",
+    "lead_id": "LED0113",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-27T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0114",
+    "lead_id": "LED0114",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-27T10:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0115",
+    "lead_id": "LED0115",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-14T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": "2026-12-14T19:26:00"
+  },
+  {
+    "followup_id": "FUP0116",
+    "lead_id": "LED0116",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-22T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0117",
+    "lead_id": "LED0117",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-11T16:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": "2026-12-11T17:10:00"
+  },
+  {
+    "followup_id": "FUP0118",
+    "lead_id": "LED0118",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-13T11:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-13T12:22:00"
+  },
+  {
+    "followup_id": "FUP0119",
+    "lead_id": "LED0119",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-28T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0120",
+    "lead_id": "LED0120",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-30T10:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0121",
+    "lead_id": "LED0121",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-22T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0122",
+    "lead_id": "LED0122",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-07T12:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": "2026-12-07T13:20:00"
+  },
+  {
+    "followup_id": "FUP0123",
+    "lead_id": "LED0123",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-11T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0124",
+    "lead_id": "LED0124",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-08T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0125",
+    "lead_id": "LED0125",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-19T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0126",
+    "lead_id": "LED0126",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-09T12:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-09T13:35:00"
+  },
+  {
+    "followup_id": "FUP0127",
+    "lead_id": "LED0127",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-12T12:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": "2026-12-12T14:16:00"
+  },
+  {
+    "followup_id": "FUP0128",
+    "lead_id": "LED0128",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-31T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0129",
+    "lead_id": "LED0129",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-30T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0130",
+    "lead_id": "LED0130",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-25T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0131",
+    "lead_id": "LED0131",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-19T11:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0132",
+    "lead_id": "LED0132",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-13T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0133",
+    "lead_id": "LED0133",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-10T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0134",
+    "lead_id": "LED0134",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-08T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-08T18:29:00"
+  },
+  {
+    "followup_id": "FUP0135",
+    "lead_id": "LED0135",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-26T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0136",
+    "lead_id": "LED0136",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-23T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0137",
+    "lead_id": "LED0137",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-29T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0138",
+    "lead_id": "LED0138",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-22T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0139",
+    "lead_id": "LED0139",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-30T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0140",
+    "lead_id": "LED0140",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-11T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0141",
+    "lead_id": "LED0141",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-16T18:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-16T18:35:00"
+  },
+  {
+    "followup_id": "FUP0142",
+    "lead_id": "LED0142",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-25T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0143",
+    "lead_id": "LED0143",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-07T15:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-07T15:45:00"
+  },
+  {
+    "followup_id": "FUP0144",
+    "lead_id": "LED0144",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-18T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0145",
+    "lead_id": "LED0145",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-27T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0146",
+    "lead_id": "LED0146",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-24T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0147",
+    "lead_id": "LED0147",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-15T15:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-15T16:45:00"
+  },
+  {
+    "followup_id": "FUP0148",
+    "lead_id": "LED0148",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-22T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0149",
+    "lead_id": "LED0149",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-24T16:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0150",
+    "lead_id": "LED0150",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-25T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0151",
+    "lead_id": "LED0151",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-28T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0152",
+    "lead_id": "LED0152",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-29T11:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0153",
+    "lead_id": "LED0153",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-23T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0154",
+    "lead_id": "LED0154",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-26T09:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0155",
+    "lead_id": "LED0155",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-27T09:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0156",
+    "lead_id": "LED0156",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-22T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0157",
+    "lead_id": "LED0157",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-09T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-09T14:22:00"
+  },
+  {
+    "followup_id": "FUP0158",
+    "lead_id": "LED0158",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-30T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0159",
+    "lead_id": "LED0159",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-27T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0160",
+    "lead_id": "LED0160",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-08T11:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": "2026-12-08T12:00:00"
+  },
+  {
+    "followup_id": "FUP0161",
+    "lead_id": "LED0161",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-16T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0162",
+    "lead_id": "LED0162",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-23T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0163",
+    "lead_id": "LED0163",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-18T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0164",
+    "lead_id": "LED0164",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-09T13:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-09T14:25:00"
+  },
+  {
+    "followup_id": "FUP0165",
+    "lead_id": "LED0165",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-25T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0166",
+    "lead_id": "LED0166",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-09T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-09T18:46:00"
+  },
+  {
+    "followup_id": "FUP0167",
+    "lead_id": "LED0167",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-18T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0168",
+    "lead_id": "LED0168",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-26T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0169",
+    "lead_id": "LED0169",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-25T09:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0170",
+    "lead_id": "LED0170",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-20T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0171",
+    "lead_id": "LED0171",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-09T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": "2026-12-09T17:49:00"
+  },
+  {
+    "followup_id": "FUP0172",
+    "lead_id": "LED0172",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-15T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-15T18:23:00"
+  },
+  {
+    "followup_id": "FUP0173",
+    "lead_id": "LED0173",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-22T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0174",
+    "lead_id": "LED0174",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-28T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0175",
+    "lead_id": "LED0175",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-10T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-10T14:45:00"
+  },
+  {
+    "followup_id": "FUP0176",
+    "lead_id": "LED0176",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-28T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0177",
+    "lead_id": "LED0177",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-18T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0178",
+    "lead_id": "LED0178",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-14T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": "2026-12-14T14:40:00"
+  },
+  {
+    "followup_id": "FUP0179",
+    "lead_id": "LED0179",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-09T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-09T17:50:00"
+  },
+  {
+    "followup_id": "FUP0180",
+    "lead_id": "LED0180",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-25T13:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0181",
+    "lead_id": "LED0181",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-22T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0182",
+    "lead_id": "LED0182",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-15T12:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-15T12:36:00"
+  },
+  {
+    "followup_id": "FUP0183",
+    "lead_id": "LED0183",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-18T11:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0184",
+    "lead_id": "LED0184",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-09T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0185",
+    "lead_id": "LED0185",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-08T16:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-08T17:38:00"
+  },
+  {
+    "followup_id": "FUP0186",
+    "lead_id": "LED0186",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-15T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0187",
+    "lead_id": "LED0187",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-15T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0188",
+    "lead_id": "LED0188",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-08T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-08T18:44:00"
+  },
+  {
+    "followup_id": "FUP0189",
+    "lead_id": "LED0189",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-23T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0190",
+    "lead_id": "LED0190",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-21T10:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0191",
+    "lead_id": "LED0191",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-29T09:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0192",
+    "lead_id": "LED0192",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-19T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0193",
+    "lead_id": "LED0193",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-18T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0194",
+    "lead_id": "LED0194",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-24T13:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0195",
+    "lead_id": "LED0195",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-22T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0196",
+    "lead_id": "LED0196",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-12T16:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-12T18:04:00"
+  },
+  {
+    "followup_id": "FUP0197",
+    "lead_id": "LED0197",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-18T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0198",
+    "lead_id": "LED0198",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-12T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0199",
+    "lead_id": "LED0199",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-10T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-10T14:54:00"
+  },
+  {
+    "followup_id": "FUP0200",
+    "lead_id": "LED0200",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-13T11:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-13T11:06:00"
+  },
+  {
+    "followup_id": "FUP0201",
+    "lead_id": "LED0201",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-20T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0202",
+    "lead_id": "LED0202",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-24T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0203",
+    "lead_id": "LED0203",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-15T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-15T18:33:00"
+  },
+  {
+    "followup_id": "FUP0204",
+    "lead_id": "LED0204",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-08T12:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-08T13:55:00"
+  },
+  {
+    "followup_id": "FUP0205",
+    "lead_id": "LED0205",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-21T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0206",
+    "lead_id": "LED0206",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-18T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0207",
+    "lead_id": "LED0207",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-07T15:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": "2026-12-07T16:31:00"
+  },
+  {
+    "followup_id": "FUP0208",
+    "lead_id": "LED0208",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-13T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0209",
+    "lead_id": "LED0209",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-18T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0210",
+    "lead_id": "LED0210",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-09T15:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-09T15:53:00"
+  },
+  {
+    "followup_id": "FUP0211",
+    "lead_id": "LED0211",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-27T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0212",
+    "lead_id": "LED0212",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-25T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0213",
+    "lead_id": "LED0213",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-12T14:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-12T15:28:00"
+  },
+  {
+    "followup_id": "FUP0214",
+    "lead_id": "LED0214",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-29T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0215",
+    "lead_id": "LED0215",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-21T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0216",
+    "lead_id": "LED0216",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-12T11:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-12T11:35:00"
+  },
+  {
+    "followup_id": "FUP0217",
+    "lead_id": "LED0217",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-30T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0218",
+    "lead_id": "LED0218",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-19T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0219",
+    "lead_id": "LED0219",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-22T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0220",
+    "lead_id": "LED0220",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-31T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0221",
+    "lead_id": "LED0221",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-15T18:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-15T19:58:00"
+  },
+  {
+    "followup_id": "FUP0222",
+    "lead_id": "LED0222",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-16T12:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-16T13:01:00"
+  },
+  {
+    "followup_id": "FUP0223",
+    "lead_id": "LED0223",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-11T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": "2026-12-11T18:29:00"
+  },
+  {
+    "followup_id": "FUP0224",
+    "lead_id": "LED0224",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-17T16:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0225",
+    "lead_id": "LED0225",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-15T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-15T19:04:00"
+  },
+  {
+    "followup_id": "FUP0226",
+    "lead_id": "LED0226",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-12T18:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-12T19:56:00"
+  },
+  {
+    "followup_id": "FUP0227",
+    "lead_id": "LED0227",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-20T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0228",
+    "lead_id": "LED0228",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-22T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0229",
+    "lead_id": "LED0229",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-21T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0230",
+    "lead_id": "LED0230",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-15T11:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-15T12:41:00"
+  },
+  {
+    "followup_id": "FUP0231",
+    "lead_id": "LED0231",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-18T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0232",
+    "lead_id": "LED0232",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-07T16:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": "2026-12-07T18:13:00"
+  },
+  {
+    "followup_id": "FUP0233",
+    "lead_id": "LED0233",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-16T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0234",
+    "lead_id": "LED0234",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-18T12:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0235",
+    "lead_id": "LED0235",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-20T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0236",
+    "lead_id": "LED0236",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-29T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0237",
+    "lead_id": "LED0237",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-15T10:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-15T11:41:00"
+  },
+  {
+    "followup_id": "FUP0238",
+    "lead_id": "LED0238",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-29T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0239",
+    "lead_id": "LED0239",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-15T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0240",
+    "lead_id": "LED0240",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-11T13:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-11T14:24:00"
+  },
+  {
+    "followup_id": "FUP0241",
+    "lead_id": "LED0241",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-15T18:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": "2026-12-15T18:37:00"
+  },
+  {
+    "followup_id": "FUP0242",
+    "lead_id": "LED0242",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-08T17:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-08T17:18:00"
+  },
+  {
+    "followup_id": "FUP0243",
+    "lead_id": "LED0243",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-15T11:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-15T12:04:00"
+  },
+  {
+    "followup_id": "FUP0244",
+    "lead_id": "LED0244",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-11T09:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-11T10:28:00"
+  },
+  {
+    "followup_id": "FUP0245",
+    "lead_id": "LED0245",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-22T14:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0246",
+    "lead_id": "LED0246",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-17T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0247",
+    "lead_id": "LED0247",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-15T15:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-15T15:28:00"
+  },
+  {
+    "followup_id": "FUP0248",
+    "lead_id": "LED0248",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-15T15:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-15T16:43:00"
+  },
+  {
+    "followup_id": "FUP0249",
+    "lead_id": "LED0249",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-19T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0250",
+    "lead_id": "LED0250",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-13T16:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-13T16:31:00"
+  },
+  {
+    "followup_id": "FUP0251",
+    "lead_id": "LED0251",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-19T13:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0252",
+    "lead_id": "LED0252",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-27T09:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0253",
+    "lead_id": "LED0253",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-22T13:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0254",
+    "lead_id": "LED0254",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-08T12:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-08T13:00:00"
+  },
+  {
+    "followup_id": "FUP0255",
+    "lead_id": "LED0255",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-07T11:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-07T12:25:00"
+  },
+  {
+    "followup_id": "FUP0256",
+    "lead_id": "LED0256",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-07T09:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-07T09:54:00"
+  },
+  {
+    "followup_id": "FUP0257",
+    "lead_id": "LED0257",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-31T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0258",
+    "lead_id": "LED0258",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-22T10:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0259",
+    "lead_id": "LED0259",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-08T14:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": "2026-12-08T15:46:00"
+  },
+  {
+    "followup_id": "FUP0260",
+    "lead_id": "LED0260",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-11T16:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-11T17:16:00"
+  },
+  {
+    "followup_id": "FUP0261",
+    "lead_id": "LED0261",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-21T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0262",
+    "lead_id": "LED0262",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-18T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0263",
+    "lead_id": "LED0263",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-22T16:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0264",
+    "lead_id": "LED0264",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-29T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0265",
+    "lead_id": "LED0265",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-12T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": "2026-12-12T18:34:00"
+  },
+  {
+    "followup_id": "FUP0266",
+    "lead_id": "LED0266",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-26T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0267",
+    "lead_id": "LED0267",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-23T11:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0268",
+    "lead_id": "LED0268",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-15T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-15T19:14:00"
+  },
+  {
+    "followup_id": "FUP0269",
+    "lead_id": "LED0269",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-19T11:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0270",
+    "lead_id": "LED0270",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-18T18:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0271",
+    "lead_id": "LED0271",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-30T10:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0272",
+    "lead_id": "LED0272",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-23T16:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0273",
+    "lead_id": "LED0273",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-16T14:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-16T14:49:00"
+  },
+  {
+    "followup_id": "FUP0274",
+    "lead_id": "LED0274",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-23T10:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0275",
+    "lead_id": "LED0275",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-12T09:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-12T09:29:00"
+  },
+  {
+    "followup_id": "FUP0276",
+    "lead_id": "LED0276",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-08T18:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": "2026-12-08T19:42:00"
+  },
+  {
+    "followup_id": "FUP0277",
+    "lead_id": "LED0277",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-29T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0278",
+    "lead_id": "LED0278",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-18T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0279",
+    "lead_id": "LED0279",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-13T16:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": "2026-12-13T17:26:00"
+  },
+  {
+    "followup_id": "FUP0280",
+    "lead_id": "LED0280",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-18T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Python Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0281",
+    "lead_id": "LED0281",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-29T09:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0282",
+    "lead_id": "LED0282",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-08T10:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-08T11:02:00"
+  },
+  {
+    "followup_id": "FUP0283",
+    "lead_id": "LED0283",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-10T10:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-10T10:29:00"
+  },
+  {
+    "followup_id": "FUP0284",
+    "lead_id": "LED0284",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-23T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about NEET Foundation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0285",
+    "lead_id": "LED0285",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-30T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0286",
+    "lead_id": "LED0286",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-31T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0287",
+    "lead_id": "LED0287",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-29T15:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Java Programming enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0288",
+    "lead_id": "LED0288",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-12T17:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-12T18:59:00"
+  },
+  {
+    "followup_id": "FUP0289",
+    "lead_id": "LED0289",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-24T18:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0290",
+    "lead_id": "LED0290",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-17T17:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0291",
+    "lead_id": "LED0291",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-20T15:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0292",
+    "lead_id": "LED0292",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-14T18:00:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Full Stack Development enquiry and next steps.",
+    "completed_at": "2026-12-14T19:15:00"
+  },
+  {
+    "followup_id": "FUP0293",
+    "lead_id": "LED0293",
+    "followup_type": "course_information",
+    "scheduled_at": "2026-12-18T16:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Tally with GST enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0294",
+    "lead_id": "LED0294",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-07T09:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Web Development enquiry and next steps.",
+    "completed_at": "2026-12-07T10:41:00"
+  },
+  {
+    "followup_id": "FUP0295",
+    "lead_id": "LED0295",
+    "followup_type": "demo_reminder",
+    "scheduled_at": "2026-12-16T09:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0296",
+    "lead_id": "LED0296",
+    "followup_type": "enrolment_check_in",
+    "scheduled_at": "2026-12-17T09:30:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0297",
+    "lead_id": "LED0297",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-23T17:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Data Analytics enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0298",
+    "lead_id": "LED0298",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-08T16:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Machine Learning enquiry and next steps.",
+    "completed_at": "2026-12-08T17:08:00"
+  },
+  {
+    "followup_id": "FUP0299",
+    "lead_id": "LED0299",
+    "followup_type": "post_demo_followup",
+    "scheduled_at": "2026-12-25T12:00:00",
+    "followup_status": "pending",
+    "message": "Follow up with the student about Banking Exam Preparation enquiry and next steps.",
+    "completed_at": null
+  },
+  {
+    "followup_id": "FUP0300",
+    "lead_id": "LED0300",
+    "followup_type": "initial_followup",
+    "scheduled_at": "2026-12-16T10:30:00",
+    "followup_status": "completed",
+    "message": "Follow up with the student about Digital Marketing enquiry and next steps.",
+    "completed_at": "2026-12-16T11:02:00"
+  }
+]
