@@ -1,0 +1,4502 @@
+[
+  {
+    "conversation_id": "CONV0001",
+    "student_id": "STU0119",
+    "lead_id": "LED0167",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Machine Learning?",
+    "channel": "email",
+    "created_at": "2026-12-02T19:50:00"
+  },
+  {
+    "conversation_id": "CONV0002",
+    "student_id": "STU0126",
+    "lead_id": "LED0049",
+    "sender_type": "agent",
+    "message_text": "I am interested in Digital Marketing. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0003",
+    "student_id": "STU0161",
+    "lead_id": "LED0041",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-12-06T14:30:00"
+  },
+  {
+    "conversation_id": "CONV0004",
+    "student_id": "STU0133",
+    "lead_id": "LED0117",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-18T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0005",
+    "student_id": "STU0112",
+    "lead_id": "LED0196",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-12-16T13:40:00"
+  },
+  {
+    "conversation_id": "CONV0006",
+    "student_id": "STU0200",
+    "lead_id": "LED0077",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-10T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0007",
+    "student_id": "STU0097",
+    "lead_id": "LED0202",
+    "sender_type": "counsellor",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-11-29T16:00:00"
+  },
+  {
+    "conversation_id": "CONV0008",
+    "student_id": "STU0133",
+    "lead_id": "LED0222",
+    "sender_type": "student",
+    "message_text": "The Full Stack Development course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-12-13T10:20:00"
+  },
+  {
+    "conversation_id": "CONV0009",
+    "student_id": "STU0041",
+    "lead_id": "LED0244",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Machine Learning course.",
+    "channel": "website",
+    "created_at": "2026-11-30T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0010",
+    "student_id": "STU0132",
+    "lead_id": "LED0205",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-13T20:10:00"
+  },
+  {
+    "conversation_id": "CONV0011",
+    "student_id": "STU0169",
+    "lead_id": "LED0287",
+    "sender_type": "student",
+    "message_text": "The Java Programming course runs for 14 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-27T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0012",
+    "student_id": "STU0002",
+    "lead_id": "LED0269",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Tally with GST?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-09T20:30:00"
+  },
+  {
+    "conversation_id": "CONV0013",
+    "student_id": "STU0188",
+    "lead_id": "LED0295",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-04T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0014",
+    "student_id": "STU0058",
+    "lead_id": "LED0098",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-11-27T08:20:00"
+  },
+  {
+    "conversation_id": "CONV0015",
+    "student_id": "STU0066",
+    "lead_id": "LED0180",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-28T10:30:00"
+  },
+  {
+    "conversation_id": "CONV0016",
+    "student_id": "STU0093",
+    "lead_id": "LED0120",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-12-13T20:50:00"
+  },
+  {
+    "conversation_id": "CONV0017",
+    "student_id": "STU0183",
+    "lead_id": "LED0058",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Web Development.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-17T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0018",
+    "student_id": "STU0030",
+    "lead_id": "LED0008",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Data Analytics?",
+    "channel": "website",
+    "created_at": "2026-12-08T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0019",
+    "student_id": "STU0021",
+    "lead_id": "LED0170",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-12-11T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0020",
+    "student_id": "STU0128",
+    "lead_id": "LED0133",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-24T10:50:00"
+  },
+  {
+    "conversation_id": "CONV0021",
+    "student_id": "STU0116",
+    "lead_id": "LED0010",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-12-01T08:20:00"
+  },
+  {
+    "conversation_id": "CONV0022",
+    "student_id": "STU0068",
+    "lead_id": "LED0031",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-28T12:00:00"
+  },
+  {
+    "conversation_id": "CONV0023",
+    "student_id": "STU0153",
+    "lead_id": "LED0005",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-09T18:50:00"
+  },
+  {
+    "conversation_id": "CONV0024",
+    "student_id": "STU0187",
+    "lead_id": "LED0056",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-12-05T11:30:00"
+  },
+  {
+    "conversation_id": "CONV0025",
+    "student_id": "STU0024",
+    "lead_id": "LED0051",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-20T17:40:00"
+  },
+  {
+    "conversation_id": "CONV0026",
+    "student_id": "STU0073",
+    "lead_id": "LED0096",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-30T19:00:00"
+  },
+  {
+    "conversation_id": "CONV0027",
+    "student_id": "STU0145",
+    "lead_id": "LED0127",
+    "sender_type": "counsellor",
+    "message_text": "I am interested in Python Programming. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-12-07T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0028",
+    "student_id": "STU0091",
+    "lead_id": "LED0081",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T13:50:00"
+  },
+  {
+    "conversation_id": "CONV0029",
+    "student_id": "STU0142",
+    "lead_id": "LED0121",
+    "sender_type": "counsellor",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-12-09T20:00:00"
+  },
+  {
+    "conversation_id": "CONV0030",
+    "student_id": "STU0064",
+    "lead_id": "LED0132",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "website",
+    "created_at": "2026-11-17T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0031",
+    "student_id": "STU0187",
+    "lead_id": "LED0078",
+    "sender_type": "student",
+    "message_text": "The Full Stack Development course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-26T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0032",
+    "student_id": "STU0112",
+    "lead_id": "LED0196",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-11-28T18:50:00"
+  },
+  {
+    "conversation_id": "CONV0033",
+    "student_id": "STU0105",
+    "lead_id": "LED0214",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Banking Exam Preparation?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-04T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0034",
+    "student_id": "STU0168",
+    "lead_id": "LED0230",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Banking Exam Preparation.",
+    "channel": "email",
+    "created_at": "2026-11-27T10:40:00"
+  },
+  {
+    "conversation_id": "CONV0035",
+    "student_id": "STU0006",
+    "lead_id": "LED0104",
+    "sender_type": "agent",
+    "message_text": "I am interested in Tally with GST. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-11-25T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0036",
+    "student_id": "STU0018",
+    "lead_id": "LED0221",
+    "sender_type": "counsellor",
+    "message_text": "Is there a demo class available for Machine Learning?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-27T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0037",
+    "student_id": "STU0044",
+    "lead_id": "LED0035",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-12-14T10:20:00"
+  },
+  {
+    "conversation_id": "CONV0038",
+    "student_id": "STU0154",
+    "lead_id": "LED0016",
+    "sender_type": "agent",
+    "message_text": "The Python Programming course runs for 12 weeks. Would you like help checking demo sessions?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-17T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0039",
+    "student_id": "STU0085",
+    "lead_id": "LED0141",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Data Analytics.",
+    "channel": "website",
+    "created_at": "2026-12-14T10:10:00"
+  },
+  {
+    "conversation_id": "CONV0040",
+    "student_id": "STU0196",
+    "lead_id": "LED0137",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-12-10T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0041",
+    "student_id": "STU0037",
+    "lead_id": "LED0014",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-11-23T15:10:00"
+  },
+  {
+    "conversation_id": "CONV0042",
+    "student_id": "STU0137",
+    "lead_id": "LED0241",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-12T14:30:00"
+  },
+  {
+    "conversation_id": "CONV0043",
+    "student_id": "STU0135",
+    "lead_id": "LED0071",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Machine Learning.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T14:00:00"
+  },
+  {
+    "conversation_id": "CONV0044",
+    "student_id": "STU0084",
+    "lead_id": "LED0212",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-12-11T20:10:00"
+  },
+  {
+    "conversation_id": "CONV0045",
+    "student_id": "STU0010",
+    "lead_id": "LED0091",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-20T17:30:00"
+  },
+  {
+    "conversation_id": "CONV0046",
+    "student_id": "STU0119",
+    "lead_id": "LED0167",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Machine Learning.",
+    "channel": "email",
+    "created_at": "2026-12-04T14:00:00"
+  },
+  {
+    "conversation_id": "CONV0047",
+    "student_id": "STU0104",
+    "lead_id": "LED0195",
+    "sender_type": "agent",
+    "message_text": "The Tally with GST course runs for 8 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-28T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0048",
+    "student_id": "STU0043",
+    "lead_id": "LED0275",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-11-22T08:40:00"
+  },
+  {
+    "conversation_id": "CONV0049",
+    "student_id": "STU0141",
+    "lead_id": "LED0232",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the NEET Foundation course.",
+    "channel": "email",
+    "created_at": "2026-11-19T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0050",
+    "student_id": "STU0022",
+    "lead_id": "LED0203",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the Machine Learning course.",
+    "channel": "email",
+    "created_at": "2026-11-30T14:40:00"
+  },
+  {
+    "conversation_id": "CONV0051",
+    "student_id": "STU0071",
+    "lead_id": "LED0026",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-05T12:20:00"
+  },
+  {
+    "conversation_id": "CONV0052",
+    "student_id": "STU0085",
+    "lead_id": "LED0086",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-18T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0053",
+    "student_id": "STU0098",
+    "lead_id": "LED0073",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-12-03T09:50:00"
+  },
+  {
+    "conversation_id": "CONV0054",
+    "student_id": "STU0183",
+    "lead_id": "LED0058",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-11-17T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0055",
+    "student_id": "STU0097",
+    "lead_id": "LED0202",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-12-17T10:30:00"
+  },
+  {
+    "conversation_id": "CONV0056",
+    "student_id": "STU0006",
+    "lead_id": "LED0104",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Tally with GST?",
+    "channel": "email",
+    "created_at": "2026-12-09T13:50:00"
+  },
+  {
+    "conversation_id": "CONV0057",
+    "student_id": "STU0130",
+    "lead_id": "LED0084",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Full Stack Development?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-15T09:50:00"
+  },
+  {
+    "conversation_id": "CONV0058",
+    "student_id": "STU0005",
+    "lead_id": "LED0186",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-05T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0059",
+    "student_id": "STU0166",
+    "lead_id": "LED0082",
+    "sender_type": "student",
+    "message_text": "The Data Analytics course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T20:10:00"
+  },
+  {
+    "conversation_id": "CONV0060",
+    "student_id": "STU0080",
+    "lead_id": "LED0290",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Full Stack Development?",
+    "channel": "email",
+    "created_at": "2026-12-12T10:10:00"
+  },
+  {
+    "conversation_id": "CONV0061",
+    "student_id": "STU0039",
+    "lead_id": "LED0027",
+    "sender_type": "student",
+    "message_text": "I am interested in Banking Exam Preparation. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T20:30:00"
+  },
+  {
+    "conversation_id": "CONV0062",
+    "student_id": "STU0193",
+    "lead_id": "LED0093",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Banking Exam Preparation?",
+    "channel": "email",
+    "created_at": "2026-11-17T11:00:00"
+  },
+  {
+    "conversation_id": "CONV0063",
+    "student_id": "STU0081",
+    "lead_id": "LED0130",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-20T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0064",
+    "student_id": "STU0166",
+    "lead_id": "LED0253",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-26T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0065",
+    "student_id": "STU0047",
+    "lead_id": "LED0227",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-17T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0066",
+    "student_id": "STU0008",
+    "lead_id": "LED0286",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Machine Learning.",
+    "channel": "website",
+    "created_at": "2026-12-16T10:10:00"
+  },
+  {
+    "conversation_id": "CONV0067",
+    "student_id": "STU0077",
+    "lead_id": "LED0179",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-26T17:40:00"
+  },
+  {
+    "conversation_id": "CONV0068",
+    "student_id": "STU0021",
+    "lead_id": "LED0170",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the NEET Foundation course.",
+    "channel": "website",
+    "created_at": "2026-12-14T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0069",
+    "student_id": "STU0088",
+    "lead_id": "LED0146",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-11-25T17:40:00"
+  },
+  {
+    "conversation_id": "CONV0070",
+    "student_id": "STU0010",
+    "lead_id": "LED0091",
+    "sender_type": "counsellor",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-11-29T13:00:00"
+  },
+  {
+    "conversation_id": "CONV0071",
+    "student_id": "STU0107",
+    "lead_id": "LED0154",
+    "sender_type": "student",
+    "message_text": "The Full Stack Development course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-21T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0072",
+    "student_id": "STU0084",
+    "lead_id": "LED0034",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Python Programming?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-14T19:20:00"
+  },
+  {
+    "conversation_id": "CONV0073",
+    "student_id": "STU0195",
+    "lead_id": "LED0270",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Tally with GST.",
+    "channel": "website",
+    "created_at": "2026-11-25T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0074",
+    "student_id": "STU0187",
+    "lead_id": "LED0056",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-12-01T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0075",
+    "student_id": "STU0185",
+    "lead_id": "LED0148",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-09T16:40:00"
+  },
+  {
+    "conversation_id": "CONV0076",
+    "student_id": "STU0056",
+    "lead_id": "LED0182",
+    "sender_type": "counsellor",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-29T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0077",
+    "student_id": "STU0196",
+    "lead_id": "LED0255",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Banking Exam Preparation?",
+    "channel": "email",
+    "created_at": "2026-11-19T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0078",
+    "student_id": "STU0011",
+    "lead_id": "LED0149",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the Machine Learning course.",
+    "channel": "email",
+    "created_at": "2026-12-14T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0079",
+    "student_id": "STU0024",
+    "lead_id": "LED0061",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Data Analytics.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-22T17:30:00"
+  },
+  {
+    "conversation_id": "CONV0080",
+    "student_id": "STU0030",
+    "lead_id": "LED0024",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-11-22T18:10:00"
+  },
+  {
+    "conversation_id": "CONV0081",
+    "student_id": "STU0006",
+    "lead_id": "LED0104",
+    "sender_type": "agent",
+    "message_text": "I am interested in Tally with GST. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-22T09:20:00"
+  },
+  {
+    "conversation_id": "CONV0082",
+    "student_id": "STU0004",
+    "lead_id": "LED0260",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-14T18:20:00"
+  },
+  {
+    "conversation_id": "CONV0083",
+    "student_id": "STU0022",
+    "lead_id": "LED0203",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-11-17T08:10:00"
+  },
+  {
+    "conversation_id": "CONV0084",
+    "student_id": "STU0021",
+    "lead_id": "LED0170",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-12-02T15:00:00"
+  },
+  {
+    "conversation_id": "CONV0085",
+    "student_id": "STU0107",
+    "lead_id": "LED0070",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-03T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0086",
+    "student_id": "STU0084",
+    "lead_id": "LED0212",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the Tally with GST course.",
+    "channel": "email",
+    "created_at": "2026-11-21T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0087",
+    "student_id": "STU0158",
+    "lead_id": "LED0162",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Java Programming course.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-11T17:50:00"
+  },
+  {
+    "conversation_id": "CONV0088",
+    "student_id": "STU0056",
+    "lead_id": "LED0182",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Banking Exam Preparation?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-09T08:20:00"
+  },
+  {
+    "conversation_id": "CONV0089",
+    "student_id": "STU0116",
+    "lead_id": "LED0274",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-28T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0090",
+    "student_id": "STU0081",
+    "lead_id": "LED0060",
+    "sender_type": "agent",
+    "message_text": "I am interested in Tally with GST. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-11-25T13:50:00"
+  },
+  {
+    "conversation_id": "CONV0091",
+    "student_id": "STU0152",
+    "lead_id": "LED0140",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-19T11:20:00"
+  },
+  {
+    "conversation_id": "CONV0092",
+    "student_id": "STU0003",
+    "lead_id": "LED0155",
+    "sender_type": "student",
+    "message_text": "I am interested in Machine Learning. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-12-12T09:20:00"
+  },
+  {
+    "conversation_id": "CONV0093",
+    "student_id": "STU0006",
+    "lead_id": "LED0104",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-12-01T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0094",
+    "student_id": "STU0198",
+    "lead_id": "LED0079",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0095",
+    "student_id": "STU0118",
+    "lead_id": "LED0074",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Data Analytics?",
+    "channel": "website",
+    "created_at": "2026-11-21T16:50:00"
+  },
+  {
+    "conversation_id": "CONV0096",
+    "student_id": "STU0091",
+    "lead_id": "LED0106",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-05T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0097",
+    "student_id": "STU0089",
+    "lead_id": "LED0003",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Tally with GST course.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-26T17:00:00"
+  },
+  {
+    "conversation_id": "CONV0098",
+    "student_id": "STU0125",
+    "lead_id": "LED0240",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Web Development?",
+    "channel": "email",
+    "created_at": "2026-12-01T20:50:00"
+  },
+  {
+    "conversation_id": "CONV0099",
+    "student_id": "STU0150",
+    "lead_id": "LED0160",
+    "sender_type": "student",
+    "message_text": "I am interested in Digital Marketing. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-11-27T11:20:00"
+  },
+  {
+    "conversation_id": "CONV0100",
+    "student_id": "STU0195",
+    "lead_id": "LED0099",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-12-07T20:30:00"
+  },
+  {
+    "conversation_id": "CONV0101",
+    "student_id": "STU0024",
+    "lead_id": "LED0061",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Data Analytics?",
+    "channel": "email",
+    "created_at": "2026-12-09T09:00:00"
+  },
+  {
+    "conversation_id": "CONV0102",
+    "student_id": "STU0169",
+    "lead_id": "LED0287",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Java Programming.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-30T13:40:00"
+  },
+  {
+    "conversation_id": "CONV0103",
+    "student_id": "STU0133",
+    "lead_id": "LED0139",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-11-22T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0104",
+    "student_id": "STU0153",
+    "lead_id": "LED0088",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-19T13:40:00"
+  },
+  {
+    "conversation_id": "CONV0105",
+    "student_id": "STU0071",
+    "lead_id": "LED0026",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-19T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0106",
+    "student_id": "STU0070",
+    "lead_id": "LED0197",
+    "sender_type": "student",
+    "message_text": "The Python Programming course runs for 12 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-05T10:50:00"
+  },
+  {
+    "conversation_id": "CONV0107",
+    "student_id": "STU0116",
+    "lead_id": "LED0229",
+    "sender_type": "agent",
+    "message_text": "I am interested in Digital Marketing. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-12-07T11:50:00"
+  },
+  {
+    "conversation_id": "CONV0108",
+    "student_id": "STU0116",
+    "lead_id": "LED0274",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-29T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0109",
+    "student_id": "STU0125",
+    "lead_id": "LED0240",
+    "sender_type": "student",
+    "message_text": "I am interested in Web Development. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-26T18:50:00"
+  },
+  {
+    "conversation_id": "CONV0110",
+    "student_id": "STU0137",
+    "lead_id": "LED0241",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Tally with GST.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-13T17:20:00"
+  },
+  {
+    "conversation_id": "CONV0111",
+    "student_id": "STU0199",
+    "lead_id": "LED0201",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-07T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0112",
+    "student_id": "STU0056",
+    "lead_id": "LED0250",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-14T13:30:00"
+  },
+  {
+    "conversation_id": "CONV0113",
+    "student_id": "STU0153",
+    "lead_id": "LED0088",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-11-28T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0114",
+    "student_id": "STU0071",
+    "lead_id": "LED0053",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-11-22T09:20:00"
+  },
+  {
+    "conversation_id": "CONV0115",
+    "student_id": "STU0174",
+    "lead_id": "LED0037",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-03T14:40:00"
+  },
+  {
+    "conversation_id": "CONV0116",
+    "student_id": "STU0175",
+    "lead_id": "LED0123",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-12T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0117",
+    "student_id": "STU0129",
+    "lead_id": "LED0175",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-11-29T14:30:00"
+  },
+  {
+    "conversation_id": "CONV0118",
+    "student_id": "STU0078",
+    "lead_id": "LED0176",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Full Stack Development.",
+    "channel": "website",
+    "created_at": "2026-12-12T18:50:00"
+  },
+  {
+    "conversation_id": "CONV0119",
+    "student_id": "STU0167",
+    "lead_id": "LED0294",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Web Development?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-29T17:30:00"
+  },
+  {
+    "conversation_id": "CONV0120",
+    "student_id": "STU0125",
+    "lead_id": "LED0285",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-12T12:30:00"
+  },
+  {
+    "conversation_id": "CONV0121",
+    "student_id": "STU0187",
+    "lead_id": "LED0056",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-23T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0122",
+    "student_id": "STU0082",
+    "lead_id": "LED0032",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Banking Exam Preparation?",
+    "channel": "website",
+    "created_at": "2026-11-19T17:50:00"
+  },
+  {
+    "conversation_id": "CONV0123",
+    "student_id": "STU0112",
+    "lead_id": "LED0076",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-30T12:30:00"
+  },
+  {
+    "conversation_id": "CONV0124",
+    "student_id": "STU0047",
+    "lead_id": "LED0296",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Digital Marketing.",
+    "channel": "email",
+    "created_at": "2026-11-26T13:20:00"
+  },
+  {
+    "conversation_id": "CONV0125",
+    "student_id": "STU0127",
+    "lead_id": "LED0156",
+    "sender_type": "counsellor",
+    "message_text": "The Full Stack Development course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-25T13:00:00"
+  },
+  {
+    "conversation_id": "CONV0126",
+    "student_id": "STU0153",
+    "lead_id": "LED0005",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-05T10:20:00"
+  },
+  {
+    "conversation_id": "CONV0127",
+    "student_id": "STU0003",
+    "lead_id": "LED0190",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the Java Programming course.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-17T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0128",
+    "student_id": "STU0126",
+    "lead_id": "LED0057",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Banking Exam Preparation course.",
+    "channel": "email",
+    "created_at": "2026-12-10T14:50:00"
+  },
+  {
+    "conversation_id": "CONV0129",
+    "student_id": "STU0097",
+    "lead_id": "LED0202",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-05T14:30:00"
+  },
+  {
+    "conversation_id": "CONV0130",
+    "student_id": "STU0020",
+    "lead_id": "LED0280",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Python Programming?",
+    "channel": "email",
+    "created_at": "2026-12-02T10:10:00"
+  },
+  {
+    "conversation_id": "CONV0131",
+    "student_id": "STU0070",
+    "lead_id": "LED0197",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-21T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0132",
+    "student_id": "STU0197",
+    "lead_id": "LED0065",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Digital Marketing?",
+    "channel": "email",
+    "created_at": "2026-11-27T08:10:00"
+  },
+  {
+    "conversation_id": "CONV0133",
+    "student_id": "STU0056",
+    "lead_id": "LED0250",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Data Analytics?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-15T10:50:00"
+  },
+  {
+    "conversation_id": "CONV0134",
+    "student_id": "STU0009",
+    "lead_id": "LED0234",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-11-28T14:40:00"
+  },
+  {
+    "conversation_id": "CONV0135",
+    "student_id": "STU0194",
+    "lead_id": "LED0233",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-21T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0136",
+    "student_id": "STU0136",
+    "lead_id": "LED0116",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-17T17:30:00"
+  },
+  {
+    "conversation_id": "CONV0137",
+    "student_id": "STU0135",
+    "lead_id": "LED0122",
+    "sender_type": "agent",
+    "message_text": "I am interested in Tally with GST. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-04T16:40:00"
+  },
+  {
+    "conversation_id": "CONV0138",
+    "student_id": "STU0150",
+    "lead_id": "LED0018",
+    "sender_type": "counsellor",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-12-02T19:20:00"
+  },
+  {
+    "conversation_id": "CONV0139",
+    "student_id": "STU0003",
+    "lead_id": "LED0298",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-15T10:50:00"
+  },
+  {
+    "conversation_id": "CONV0140",
+    "student_id": "STU0195",
+    "lead_id": "LED0270",
+    "sender_type": "counsellor",
+    "message_text": "I am interested in Tally with GST. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-12-03T16:00:00"
+  },
+  {
+    "conversation_id": "CONV0141",
+    "student_id": "STU0084",
+    "lead_id": "LED0046",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-11-24T18:50:00"
+  },
+  {
+    "conversation_id": "CONV0142",
+    "student_id": "STU0056",
+    "lead_id": "LED0277",
+    "sender_type": "agent",
+    "message_text": "I am interested in Web Development. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-11-28T08:20:00"
+  },
+  {
+    "conversation_id": "CONV0143",
+    "student_id": "STU0071",
+    "lead_id": "LED0006",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-11-19T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0144",
+    "student_id": "STU0021",
+    "lead_id": "LED0170",
+    "sender_type": "student",
+    "message_text": "I am interested in NEET Foundation. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-12-08T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0145",
+    "student_id": "STU0127",
+    "lead_id": "LED0156",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-09T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0146",
+    "student_id": "STU0191",
+    "lead_id": "LED0297",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Data Analytics course.",
+    "channel": "email",
+    "created_at": "2026-11-26T12:50:00"
+  },
+  {
+    "conversation_id": "CONV0147",
+    "student_id": "STU0037",
+    "lead_id": "LED0014",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Data Analytics?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-13T16:00:00"
+  },
+  {
+    "conversation_id": "CONV0148",
+    "student_id": "STU0081",
+    "lead_id": "LED0130",
+    "sender_type": "student",
+    "message_text": "I am interested in Web Development. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-12-09T12:00:00"
+  },
+  {
+    "conversation_id": "CONV0149",
+    "student_id": "STU0183",
+    "lead_id": "LED0058",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T10:50:00"
+  },
+  {
+    "conversation_id": "CONV0150",
+    "student_id": "STU0003",
+    "lead_id": "LED0190",
+    "sender_type": "agent",
+    "message_text": "I am interested in Java Programming. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-22T19:10:00"
+  },
+  {
+    "conversation_id": "CONV0151",
+    "student_id": "STU0193",
+    "lead_id": "LED0093",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Banking Exam Preparation course.",
+    "channel": "email",
+    "created_at": "2026-12-07T09:10:00"
+  },
+  {
+    "conversation_id": "CONV0152",
+    "student_id": "STU0198",
+    "lead_id": "LED0079",
+    "sender_type": "agent",
+    "message_text": "The Banking Exam Preparation course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-23T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0153",
+    "student_id": "STU0173",
+    "lead_id": "LED0226",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Machine Learning?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-11T17:50:00"
+  },
+  {
+    "conversation_id": "CONV0154",
+    "student_id": "STU0049",
+    "lead_id": "LED0028",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Java Programming?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T10:30:00"
+  },
+  {
+    "conversation_id": "CONV0155",
+    "student_id": "STU0041",
+    "lead_id": "LED0244",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-11-17T20:40:00"
+  },
+  {
+    "conversation_id": "CONV0156",
+    "student_id": "STU0104",
+    "lead_id": "LED0195",
+    "sender_type": "agent",
+    "message_text": "The Tally with GST course runs for 8 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-02T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0157",
+    "student_id": "STU0048",
+    "lead_id": "LED0223",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-12-05T18:20:00"
+  },
+  {
+    "conversation_id": "CONV0158",
+    "student_id": "STU0195",
+    "lead_id": "LED0022",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-11-27T13:30:00"
+  },
+  {
+    "conversation_id": "CONV0159",
+    "student_id": "STU0152",
+    "lead_id": "LED0140",
+    "sender_type": "student",
+    "message_text": "I am interested in Web Development. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-11-22T09:20:00"
+  },
+  {
+    "conversation_id": "CONV0160",
+    "student_id": "STU0123",
+    "lead_id": "LED0300",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-11-24T11:50:00"
+  },
+  {
+    "conversation_id": "CONV0161",
+    "student_id": "STU0187",
+    "lead_id": "LED0100",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-11-25T10:20:00"
+  },
+  {
+    "conversation_id": "CONV0162",
+    "student_id": "STU0071",
+    "lead_id": "LED0006",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Python Programming?",
+    "channel": "email",
+    "created_at": "2026-12-17T14:00:00"
+  },
+  {
+    "conversation_id": "CONV0163",
+    "student_id": "STU0004",
+    "lead_id": "LED0054",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-10T19:20:00"
+  },
+  {
+    "conversation_id": "CONV0164",
+    "student_id": "STU0195",
+    "lead_id": "LED0099",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-15T08:40:00"
+  },
+  {
+    "conversation_id": "CONV0165",
+    "student_id": "STU0115",
+    "lead_id": "LED0112",
+    "sender_type": "counsellor",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-12-14T19:00:00"
+  },
+  {
+    "conversation_id": "CONV0166",
+    "student_id": "STU0018",
+    "lead_id": "LED0067",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-11-29T20:10:00"
+  },
+  {
+    "conversation_id": "CONV0167",
+    "student_id": "STU0155",
+    "lead_id": "LED0095",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-26T09:50:00"
+  },
+  {
+    "conversation_id": "CONV0168",
+    "student_id": "STU0068",
+    "lead_id": "LED0142",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-19T18:20:00"
+  },
+  {
+    "conversation_id": "CONV0169",
+    "student_id": "STU0147",
+    "lead_id": "LED0083",
+    "sender_type": "agent",
+    "message_text": "I am interested in Java Programming. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-23T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0170",
+    "student_id": "STU0001",
+    "lead_id": "LED0171",
+    "sender_type": "counsellor",
+    "message_text": "I am interested in Python Programming. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-17T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0171",
+    "student_id": "STU0060",
+    "lead_id": "LED0036",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Banking Exam Preparation.",
+    "channel": "email",
+    "created_at": "2026-11-28T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0172",
+    "student_id": "STU0200",
+    "lead_id": "LED0252",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-11-23T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0173",
+    "student_id": "STU0030",
+    "lead_id": "LED0055",
+    "sender_type": "counsellor",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-12-09T09:00:00"
+  },
+  {
+    "conversation_id": "CONV0174",
+    "student_id": "STU0174",
+    "lead_id": "LED0037",
+    "sender_type": "agent",
+    "message_text": "I am interested in NEET Foundation. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-23T15:00:00"
+  },
+  {
+    "conversation_id": "CONV0175",
+    "student_id": "STU0200",
+    "lead_id": "LED0077",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-18T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0176",
+    "student_id": "STU0196",
+    "lead_id": "LED0137",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-11-19T14:40:00"
+  },
+  {
+    "conversation_id": "CONV0177",
+    "student_id": "STU0012",
+    "lead_id": "LED0264",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-12-02T14:30:00"
+  },
+  {
+    "conversation_id": "CONV0178",
+    "student_id": "STU0060",
+    "lead_id": "LED0036",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Banking Exam Preparation course.",
+    "channel": "website",
+    "created_at": "2026-12-05T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0179",
+    "student_id": "STU0001",
+    "lead_id": "LED0291",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-07T18:20:00"
+  },
+  {
+    "conversation_id": "CONV0180",
+    "student_id": "STU0099",
+    "lead_id": "LED0029",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-15T13:40:00"
+  },
+  {
+    "conversation_id": "CONV0181",
+    "student_id": "STU0192",
+    "lead_id": "LED0042",
+    "sender_type": "agent",
+    "message_text": "I am interested in Tally with GST. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-11-27T11:10:00"
+  },
+  {
+    "conversation_id": "CONV0182",
+    "student_id": "STU0169",
+    "lead_id": "LED0021",
+    "sender_type": "counsellor",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-11T12:50:00"
+  },
+  {
+    "conversation_id": "CONV0183",
+    "student_id": "STU0030",
+    "lead_id": "LED0055",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-02T09:50:00"
+  },
+  {
+    "conversation_id": "CONV0184",
+    "student_id": "STU0058",
+    "lead_id": "LED0098",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Python Programming.",
+    "channel": "website",
+    "created_at": "2026-12-17T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0185",
+    "student_id": "STU0036",
+    "lead_id": "LED0251",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-11-27T12:30:00"
+  },
+  {
+    "conversation_id": "CONV0186",
+    "student_id": "STU0145",
+    "lead_id": "LED0231",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the Python Programming course.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T13:00:00"
+  },
+  {
+    "conversation_id": "CONV0187",
+    "student_id": "STU0195",
+    "lead_id": "LED0022",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Python Programming.",
+    "channel": "email",
+    "created_at": "2026-11-22T18:50:00"
+  },
+  {
+    "conversation_id": "CONV0188",
+    "student_id": "STU0189",
+    "lead_id": "LED0235",
+    "sender_type": "counsellor",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-13T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0189",
+    "student_id": "STU0174",
+    "lead_id": "LED0037",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for NEET Foundation?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-02T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0190",
+    "student_id": "STU0030",
+    "lead_id": "LED0024",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-12-13T08:10:00"
+  },
+  {
+    "conversation_id": "CONV0191",
+    "student_id": "STU0071",
+    "lead_id": "LED0026",
+    "sender_type": "counsellor",
+    "message_text": "Could you share the duration and topics covered in Tally with GST?",
+    "channel": "email",
+    "created_at": "2026-12-03T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0192",
+    "student_id": "STU0112",
+    "lead_id": "LED0033",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Data Analytics?",
+    "channel": "email",
+    "created_at": "2026-12-14T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0193",
+    "student_id": "STU0071",
+    "lead_id": "LED0113",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Python Programming.",
+    "channel": "email",
+    "created_at": "2026-12-04T13:50:00"
+  },
+  {
+    "conversation_id": "CONV0194",
+    "student_id": "STU0004",
+    "lead_id": "LED0206",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-29T16:10:00"
+  },
+  {
+    "conversation_id": "CONV0195",
+    "student_id": "STU0099",
+    "lead_id": "LED0110",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-12-12T13:00:00"
+  },
+  {
+    "conversation_id": "CONV0196",
+    "student_id": "STU0085",
+    "lead_id": "LED0141",
+    "sender_type": "student",
+    "message_text": "The Data Analytics course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-12T19:20:00"
+  },
+  {
+    "conversation_id": "CONV0197",
+    "student_id": "STU0096",
+    "lead_id": "LED0085",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-16T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0198",
+    "student_id": "STU0039",
+    "lead_id": "LED0193",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Java Programming course.",
+    "channel": "website",
+    "created_at": "2026-11-19T15:00:00"
+  },
+  {
+    "conversation_id": "CONV0199",
+    "student_id": "STU0185",
+    "lead_id": "LED0004",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Java Programming?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-25T18:40:00"
+  },
+  {
+    "conversation_id": "CONV0200",
+    "student_id": "STU0105",
+    "lead_id": "LED0214",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-25T10:10:00"
+  },
+  {
+    "conversation_id": "CONV0201",
+    "student_id": "STU0133",
+    "lead_id": "LED0139",
+    "sender_type": "agent",
+    "message_text": "The Banking Exam Preparation course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-10T10:40:00"
+  },
+  {
+    "conversation_id": "CONV0202",
+    "student_id": "STU0117",
+    "lead_id": "LED0020",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-02T17:00:00"
+  },
+  {
+    "conversation_id": "CONV0203",
+    "student_id": "STU0003",
+    "lead_id": "LED0155",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Machine Learning course.",
+    "channel": "website",
+    "created_at": "2026-11-30T11:10:00"
+  },
+  {
+    "conversation_id": "CONV0204",
+    "student_id": "STU0192",
+    "lead_id": "LED0272",
+    "sender_type": "counsellor",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-06T20:40:00"
+  },
+  {
+    "conversation_id": "CONV0205",
+    "student_id": "STU0071",
+    "lead_id": "LED0113",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-11-26T11:20:00"
+  },
+  {
+    "conversation_id": "CONV0206",
+    "student_id": "STU0187",
+    "lead_id": "LED0100",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Digital Marketing?",
+    "channel": "website",
+    "created_at": "2026-11-26T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0207",
+    "student_id": "STU0166",
+    "lead_id": "LED0082",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Data Analytics course.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T18:20:00"
+  },
+  {
+    "conversation_id": "CONV0208",
+    "student_id": "STU0080",
+    "lead_id": "LED0108",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-11-28T20:30:00"
+  },
+  {
+    "conversation_id": "CONV0209",
+    "student_id": "STU0004",
+    "lead_id": "LED0054",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-12T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0210",
+    "student_id": "STU0012",
+    "lead_id": "LED0264",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Banking Exam Preparation.",
+    "channel": "email",
+    "created_at": "2026-11-24T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0211",
+    "student_id": "STU0119",
+    "lead_id": "LED0167",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-11-26T13:10:00"
+  },
+  {
+    "conversation_id": "CONV0212",
+    "student_id": "STU0119",
+    "lead_id": "LED0167",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Machine Learning.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0213",
+    "student_id": "STU0071",
+    "lead_id": "LED0113",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-12-02T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0214",
+    "student_id": "STU0021",
+    "lead_id": "LED0111",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-12T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0215",
+    "student_id": "STU0189",
+    "lead_id": "LED0235",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0216",
+    "student_id": "STU0047",
+    "lead_id": "LED0066",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-12-16T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0217",
+    "student_id": "STU0116",
+    "lead_id": "LED0239",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Data Analytics?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-23T13:10:00"
+  },
+  {
+    "conversation_id": "CONV0218",
+    "student_id": "STU0091",
+    "lead_id": "LED0081",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-11-17T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0219",
+    "student_id": "STU0165",
+    "lead_id": "LED0284",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in NEET Foundation?",
+    "channel": "website",
+    "created_at": "2026-12-04T16:30:00"
+  },
+  {
+    "conversation_id": "CONV0220",
+    "student_id": "STU0005",
+    "lead_id": "LED0243",
+    "sender_type": "agent",
+    "message_text": "I am interested in Data Analytics. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-12-17T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0221",
+    "student_id": "STU0145",
+    "lead_id": "LED0127",
+    "sender_type": "student",
+    "message_text": "The Python Programming course runs for 12 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-11-29T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0222",
+    "student_id": "STU0167",
+    "lead_id": "LED0294",
+    "sender_type": "agent",
+    "message_text": "The Web Development course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-16T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0223",
+    "student_id": "STU0063",
+    "lead_id": "LED0259",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-05T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0224",
+    "student_id": "STU0141",
+    "lead_id": "LED0232",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in NEET Foundation?",
+    "channel": "email",
+    "created_at": "2026-11-30T20:00:00"
+  },
+  {
+    "conversation_id": "CONV0225",
+    "student_id": "STU0118",
+    "lead_id": "LED0209",
+    "sender_type": "counsellor",
+    "message_text": "Is there a demo class available for Data Analytics?",
+    "channel": "email",
+    "created_at": "2026-12-06T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0226",
+    "student_id": "STU0030",
+    "lead_id": "LED0047",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-08T10:50:00"
+  },
+  {
+    "conversation_id": "CONV0227",
+    "student_id": "STU0096",
+    "lead_id": "LED0293",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Tally with GST course.",
+    "channel": "email",
+    "created_at": "2026-12-03T15:10:00"
+  },
+  {
+    "conversation_id": "CONV0228",
+    "student_id": "STU0071",
+    "lead_id": "LED0208",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-11-27T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0229",
+    "student_id": "STU0126",
+    "lead_id": "LED0001",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in NEET Foundation?",
+    "channel": "email",
+    "created_at": "2026-12-05T19:20:00"
+  },
+  {
+    "conversation_id": "CONV0230",
+    "student_id": "STU0196",
+    "lead_id": "LED0017",
+    "sender_type": "student",
+    "message_text": "I am interested in Machine Learning. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-11-25T17:40:00"
+  },
+  {
+    "conversation_id": "CONV0231",
+    "student_id": "STU0035",
+    "lead_id": "LED0107",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Data Analytics?",
+    "channel": "website",
+    "created_at": "2026-11-28T13:50:00"
+  },
+  {
+    "conversation_id": "CONV0232",
+    "student_id": "STU0012",
+    "lead_id": "LED0264",
+    "sender_type": "counsellor",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T08:00:00"
+  },
+  {
+    "conversation_id": "CONV0233",
+    "student_id": "STU0044",
+    "lead_id": "LED0188",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Web Development course.",
+    "channel": "email",
+    "created_at": "2026-12-06T13:10:00"
+  },
+  {
+    "conversation_id": "CONV0234",
+    "student_id": "STU0169",
+    "lead_id": "LED0287",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-11-25T20:10:00"
+  },
+  {
+    "conversation_id": "CONV0235",
+    "student_id": "STU0040",
+    "lead_id": "LED0172",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Machine Learning?",
+    "channel": "email",
+    "created_at": "2026-11-27T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0236",
+    "student_id": "STU0080",
+    "lead_id": "LED0108",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for NEET Foundation.",
+    "channel": "email",
+    "created_at": "2026-12-07T13:20:00"
+  },
+  {
+    "conversation_id": "CONV0237",
+    "student_id": "STU0166",
+    "lead_id": "LED0217",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Digital Marketing?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T13:30:00"
+  },
+  {
+    "conversation_id": "CONV0238",
+    "student_id": "STU0158",
+    "lead_id": "LED0257",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Full Stack Development?",
+    "channel": "email",
+    "created_at": "2026-12-02T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0239",
+    "student_id": "STU0112",
+    "lead_id": "LED0273",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-28T13:50:00"
+  },
+  {
+    "conversation_id": "CONV0240",
+    "student_id": "STU0084",
+    "lead_id": "LED0034",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-15T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0241",
+    "student_id": "STU0185",
+    "lead_id": "LED0148",
+    "sender_type": "counsellor",
+    "message_text": "Could you share the duration and topics covered in Machine Learning?",
+    "channel": "website",
+    "created_at": "2026-12-14T10:20:00"
+  },
+  {
+    "conversation_id": "CONV0242",
+    "student_id": "STU0112",
+    "lead_id": "LED0076",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Digital Marketing.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-01T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0243",
+    "student_id": "STU0105",
+    "lead_id": "LED0214",
+    "sender_type": "counsellor",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-18T10:30:00"
+  },
+  {
+    "conversation_id": "CONV0244",
+    "student_id": "STU0093",
+    "lead_id": "LED0216",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-12-17T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0245",
+    "student_id": "STU0105",
+    "lead_id": "LED0012",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Banking Exam Preparation.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-21T16:50:00"
+  },
+  {
+    "conversation_id": "CONV0246",
+    "student_id": "STU0081",
+    "lead_id": "LED0211",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-27T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0247",
+    "student_id": "STU0192",
+    "lead_id": "LED0272",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-03T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0248",
+    "student_id": "STU0184",
+    "lead_id": "LED0157",
+    "sender_type": "student",
+    "message_text": "I am interested in Full Stack Development. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-10T15:20:00"
+  },
+  {
+    "conversation_id": "CONV0249",
+    "student_id": "STU0124",
+    "lead_id": "LED0025",
+    "sender_type": "student",
+    "message_text": "I am interested in Banking Exam Preparation. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-12-03T10:40:00"
+  },
+  {
+    "conversation_id": "CONV0250",
+    "student_id": "STU0043",
+    "lead_id": "LED0275",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Banking Exam Preparation?",
+    "channel": "email",
+    "created_at": "2026-11-21T19:50:00"
+  },
+  {
+    "conversation_id": "CONV0251",
+    "student_id": "STU0198",
+    "lead_id": "LED0079",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Banking Exam Preparation?",
+    "channel": "website",
+    "created_at": "2026-12-16T13:40:00"
+  },
+  {
+    "conversation_id": "CONV0252",
+    "student_id": "STU0173",
+    "lead_id": "LED0226",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Machine Learning?",
+    "channel": "website",
+    "created_at": "2026-12-11T16:50:00"
+  },
+  {
+    "conversation_id": "CONV0253",
+    "student_id": "STU0180",
+    "lead_id": "LED0163",
+    "sender_type": "counsellor",
+    "message_text": "Is there a demo class available for NEET Foundation?",
+    "channel": "website",
+    "created_at": "2026-12-06T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0254",
+    "student_id": "STU0116",
+    "lead_id": "LED0274",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Machine Learning course.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-05T15:10:00"
+  },
+  {
+    "conversation_id": "CONV0255",
+    "student_id": "STU0115",
+    "lead_id": "LED0164",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-11-30T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0256",
+    "student_id": "STU0175",
+    "lead_id": "LED0152",
+    "sender_type": "agent",
+    "message_text": "I am interested in Full Stack Development. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-11-17T20:40:00"
+  },
+  {
+    "conversation_id": "CONV0257",
+    "student_id": "STU0112",
+    "lead_id": "LED0076",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-11-18T15:20:00"
+  },
+  {
+    "conversation_id": "CONV0258",
+    "student_id": "STU0183",
+    "lead_id": "LED0058",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Web Development course.",
+    "channel": "website",
+    "created_at": "2026-12-13T18:40:00"
+  },
+  {
+    "conversation_id": "CONV0259",
+    "student_id": "STU0157",
+    "lead_id": "LED0158",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-21T11:30:00"
+  },
+  {
+    "conversation_id": "CONV0260",
+    "student_id": "STU0100",
+    "lead_id": "LED0048",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-27T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0261",
+    "student_id": "STU0037",
+    "lead_id": "LED0114",
+    "sender_type": "agent",
+    "message_text": "I am interested in Digital Marketing. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-12-11T08:00:00"
+  },
+  {
+    "conversation_id": "CONV0262",
+    "student_id": "STU0116",
+    "lead_id": "LED0229",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Digital Marketing?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-01T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0263",
+    "student_id": "STU0180",
+    "lead_id": "LED0163",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-17T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0264",
+    "student_id": "STU0079",
+    "lead_id": "LED0204",
+    "sender_type": "student",
+    "message_text": "The Banking Exam Preparation course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-12-06T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0265",
+    "student_id": "STU0088",
+    "lead_id": "LED0146",
+    "sender_type": "student",
+    "message_text": "I am interested in NEET Foundation. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-12-03T16:00:00"
+  },
+  {
+    "conversation_id": "CONV0266",
+    "student_id": "STU0125",
+    "lead_id": "LED0228",
+    "sender_type": "agent",
+    "message_text": "The NEET Foundation course runs for 36 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-11-22T15:20:00"
+  },
+  {
+    "conversation_id": "CONV0267",
+    "student_id": "STU0003",
+    "lead_id": "LED0218",
+    "sender_type": "agent",
+    "message_text": "The Data Analytics course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-12-13T17:40:00"
+  },
+  {
+    "conversation_id": "CONV0268",
+    "student_id": "STU0118",
+    "lead_id": "LED0074",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-20T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0269",
+    "student_id": "STU0039",
+    "lead_id": "LED0193",
+    "sender_type": "student",
+    "message_text": "The Java Programming course runs for 14 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-11-27T12:30:00"
+  },
+  {
+    "conversation_id": "CONV0270",
+    "student_id": "STU0125",
+    "lead_id": "LED0285",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-11-23T10:10:00"
+  },
+  {
+    "conversation_id": "CONV0271",
+    "student_id": "STU0112",
+    "lead_id": "LED0196",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0272",
+    "student_id": "STU0166",
+    "lead_id": "LED0253",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-10T08:00:00"
+  },
+  {
+    "conversation_id": "CONV0273",
+    "student_id": "STU0138",
+    "lead_id": "LED0135",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-11-21T18:30:00"
+  },
+  {
+    "conversation_id": "CONV0274",
+    "student_id": "STU0185",
+    "lead_id": "LED0148",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-18T19:50:00"
+  },
+  {
+    "conversation_id": "CONV0275",
+    "student_id": "STU0032",
+    "lead_id": "LED0015",
+    "sender_type": "student",
+    "message_text": "I am interested in Banking Exam Preparation. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-12-02T09:40:00"
+  },
+  {
+    "conversation_id": "CONV0276",
+    "student_id": "STU0005",
+    "lead_id": "LED0186",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-04T12:50:00"
+  },
+  {
+    "conversation_id": "CONV0277",
+    "student_id": "STU0041",
+    "lead_id": "LED0244",
+    "sender_type": "counsellor",
+    "message_text": "Could you share the duration and topics covered in Machine Learning?",
+    "channel": "email",
+    "created_at": "2026-12-06T16:50:00"
+  },
+  {
+    "conversation_id": "CONV0278",
+    "student_id": "STU0022",
+    "lead_id": "LED0009",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Java Programming?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-29T08:10:00"
+  },
+  {
+    "conversation_id": "CONV0279",
+    "student_id": "STU0132",
+    "lead_id": "LED0237",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Data Analytics?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0280",
+    "student_id": "STU0185",
+    "lead_id": "LED0185",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-16T12:20:00"
+  },
+  {
+    "conversation_id": "CONV0281",
+    "student_id": "STU0074",
+    "lead_id": "LED0040",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-12-12T20:00:00"
+  },
+  {
+    "conversation_id": "CONV0282",
+    "student_id": "STU0085",
+    "lead_id": "LED0086",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-21T18:20:00"
+  },
+  {
+    "conversation_id": "CONV0283",
+    "student_id": "STU0005",
+    "lead_id": "LED0186",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-12-06T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0284",
+    "student_id": "STU0173",
+    "lead_id": "LED0266",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-04T13:10:00"
+  },
+  {
+    "conversation_id": "CONV0285",
+    "student_id": "STU0115",
+    "lead_id": "LED0112",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Digital Marketing.",
+    "channel": "email",
+    "created_at": "2026-11-21T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0286",
+    "student_id": "STU0195",
+    "lead_id": "LED0270",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-30T19:00:00"
+  },
+  {
+    "conversation_id": "CONV0287",
+    "student_id": "STU0146",
+    "lead_id": "LED0236",
+    "sender_type": "counsellor",
+    "message_text": "Could you share the duration and topics covered in Web Development?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-21T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0288",
+    "student_id": "STU0077",
+    "lead_id": "LED0179",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-13T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0289",
+    "student_id": "STU0078",
+    "lead_id": "LED0176",
+    "sender_type": "student",
+    "message_text": "I am interested in Full Stack Development. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-12-17T19:00:00"
+  },
+  {
+    "conversation_id": "CONV0290",
+    "student_id": "STU0047",
+    "lead_id": "LED0066",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Machine Learning?",
+    "channel": "website",
+    "created_at": "2026-11-25T11:20:00"
+  },
+  {
+    "conversation_id": "CONV0291",
+    "student_id": "STU0080",
+    "lead_id": "LED0108",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in NEET Foundation?",
+    "channel": "website",
+    "created_at": "2026-12-04T19:00:00"
+  },
+  {
+    "conversation_id": "CONV0292",
+    "student_id": "STU0116",
+    "lead_id": "LED0010",
+    "sender_type": "agent",
+    "message_text": "The Banking Exam Preparation course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-12-16T11:00:00"
+  },
+  {
+    "conversation_id": "CONV0293",
+    "student_id": "STU0095",
+    "lead_id": "LED0263",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-14T12:00:00"
+  },
+  {
+    "conversation_id": "CONV0294",
+    "student_id": "STU0003",
+    "lead_id": "LED0155",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Machine Learning?",
+    "channel": "website",
+    "created_at": "2026-11-22T09:40:00"
+  },
+  {
+    "conversation_id": "CONV0295",
+    "student_id": "STU0048",
+    "lead_id": "LED0103",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-17T09:10:00"
+  },
+  {
+    "conversation_id": "CONV0296",
+    "student_id": "STU0038",
+    "lead_id": "LED0143",
+    "sender_type": "counsellor",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-06T10:40:00"
+  },
+  {
+    "conversation_id": "CONV0297",
+    "student_id": "STU0133",
+    "lead_id": "LED0124",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Full Stack Development?",
+    "channel": "email",
+    "created_at": "2026-12-14T17:00:00"
+  },
+  {
+    "conversation_id": "CONV0298",
+    "student_id": "STU0115",
+    "lead_id": "LED0112",
+    "sender_type": "agent",
+    "message_text": "I am interested in Digital Marketing. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-12-12T20:40:00"
+  },
+  {
+    "conversation_id": "CONV0299",
+    "student_id": "STU0024",
+    "lead_id": "LED0051",
+    "sender_type": "counsellor",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-20T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0300",
+    "student_id": "STU0155",
+    "lead_id": "LED0095",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Full Stack Development?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-12T13:30:00"
+  },
+  {
+    "conversation_id": "CONV0301",
+    "student_id": "STU0099",
+    "lead_id": "LED0110",
+    "sender_type": "agent",
+    "message_text": "The Web Development course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-12-14T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0302",
+    "student_id": "STU0116",
+    "lead_id": "LED0239",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Data Analytics?",
+    "channel": "email",
+    "created_at": "2026-12-02T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0303",
+    "student_id": "STU0185",
+    "lead_id": "LED0148",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Machine Learning course.",
+    "channel": "website",
+    "created_at": "2026-12-15T13:30:00"
+  },
+  {
+    "conversation_id": "CONV0304",
+    "student_id": "STU0005",
+    "lead_id": "LED0198",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T12:50:00"
+  },
+  {
+    "conversation_id": "CONV0305",
+    "student_id": "STU0136",
+    "lead_id": "LED0116",
+    "sender_type": "agent",
+    "message_text": "I am interested in Web Development. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-11-20T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0306",
+    "student_id": "STU0041",
+    "lead_id": "LED0244",
+    "sender_type": "counsellor",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-12T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0307",
+    "student_id": "STU0004",
+    "lead_id": "LED0054",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-11-26T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0308",
+    "student_id": "STU0118",
+    "lead_id": "LED0074",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-11-29T09:50:00"
+  },
+  {
+    "conversation_id": "CONV0309",
+    "student_id": "STU0084",
+    "lead_id": "LED0034",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Python Programming.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-07T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0310",
+    "student_id": "STU0074",
+    "lead_id": "LED0063",
+    "sender_type": "student",
+    "message_text": "The Digital Marketing course runs for 10 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-24T15:20:00"
+  },
+  {
+    "conversation_id": "CONV0311",
+    "student_id": "STU0003",
+    "lead_id": "LED0298",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-17T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0312",
+    "student_id": "STU0071",
+    "lead_id": "LED0208",
+    "sender_type": "counsellor",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-09T10:30:00"
+  },
+  {
+    "conversation_id": "CONV0313",
+    "student_id": "STU0074",
+    "lead_id": "LED0063",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-10T18:10:00"
+  },
+  {
+    "conversation_id": "CONV0314",
+    "student_id": "STU0024",
+    "lead_id": "LED0051",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Java Programming?",
+    "channel": "website",
+    "created_at": "2026-12-02T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0315",
+    "student_id": "STU0112",
+    "lead_id": "LED0196",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-13T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0316",
+    "student_id": "STU0026",
+    "lead_id": "LED0050",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-23T16:30:00"
+  },
+  {
+    "conversation_id": "CONV0317",
+    "student_id": "STU0006",
+    "lead_id": "LED0104",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-12-02T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0318",
+    "student_id": "STU0078",
+    "lead_id": "LED0176",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-30T08:00:00"
+  },
+  {
+    "conversation_id": "CONV0319",
+    "student_id": "STU0024",
+    "lead_id": "LED0061",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-20T14:30:00"
+  },
+  {
+    "conversation_id": "CONV0320",
+    "student_id": "STU0085",
+    "lead_id": "LED0019",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-11-26T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0321",
+    "student_id": "STU0096",
+    "lead_id": "LED0085",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Machine Learning?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-08T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0322",
+    "student_id": "STU0126",
+    "lead_id": "LED0057",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-26T16:50:00"
+  },
+  {
+    "conversation_id": "CONV0323",
+    "student_id": "STU0096",
+    "lead_id": "LED0293",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-11-20T10:40:00"
+  },
+  {
+    "conversation_id": "CONV0324",
+    "student_id": "STU0199",
+    "lead_id": "LED0201",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-05T17:50:00"
+  },
+  {
+    "conversation_id": "CONV0325",
+    "student_id": "STU0088",
+    "lead_id": "LED0146",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the NEET Foundation course.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-29T08:10:00"
+  },
+  {
+    "conversation_id": "CONV0326",
+    "student_id": "STU0077",
+    "lead_id": "LED0179",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-17T20:50:00"
+  },
+  {
+    "conversation_id": "CONV0327",
+    "student_id": "STU0104",
+    "lead_id": "LED0195",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-12-06T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0328",
+    "student_id": "STU0165",
+    "lead_id": "LED0126",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-12-08T17:00:00"
+  },
+  {
+    "conversation_id": "CONV0329",
+    "student_id": "STU0084",
+    "lead_id": "LED0034",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Python Programming?",
+    "channel": "email",
+    "created_at": "2026-12-07T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0330",
+    "student_id": "STU0119",
+    "lead_id": "LED0167",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-11-20T14:40:00"
+  },
+  {
+    "conversation_id": "CONV0331",
+    "student_id": "STU0093",
+    "lead_id": "LED0216",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-02T17:00:00"
+  },
+  {
+    "conversation_id": "CONV0332",
+    "student_id": "STU0104",
+    "lead_id": "LED0194",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-11-29T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0333",
+    "student_id": "STU0091",
+    "lead_id": "LED0106",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-22T20:50:00"
+  },
+  {
+    "conversation_id": "CONV0334",
+    "student_id": "STU0085",
+    "lead_id": "LED0086",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-04T11:30:00"
+  },
+  {
+    "conversation_id": "CONV0335",
+    "student_id": "STU0180",
+    "lead_id": "LED0039",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-11T12:20:00"
+  },
+  {
+    "conversation_id": "CONV0336",
+    "student_id": "STU0083",
+    "lead_id": "LED0153",
+    "sender_type": "counsellor",
+    "message_text": "The Machine Learning course runs for 20 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-22T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0337",
+    "student_id": "STU0100",
+    "lead_id": "LED0048",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-14T17:20:00"
+  },
+  {
+    "conversation_id": "CONV0338",
+    "student_id": "STU0044",
+    "lead_id": "LED0035",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-02T14:10:00"
+  },
+  {
+    "conversation_id": "CONV0339",
+    "student_id": "STU0074",
+    "lead_id": "LED0040",
+    "sender_type": "agent",
+    "message_text": "I am interested in Java Programming. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-01T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0340",
+    "student_id": "STU0056",
+    "lead_id": "LED0277",
+    "sender_type": "student",
+    "message_text": "The Web Development course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-05T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0341",
+    "student_id": "STU0194",
+    "lead_id": "LED0233",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-12-12T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0342",
+    "student_id": "STU0083",
+    "lead_id": "LED0265",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-02T11:50:00"
+  },
+  {
+    "conversation_id": "CONV0343",
+    "student_id": "STU0125",
+    "lead_id": "LED0240",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-30T20:40:00"
+  },
+  {
+    "conversation_id": "CONV0344",
+    "student_id": "STU0080",
+    "lead_id": "LED0290",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-01T11:20:00"
+  },
+  {
+    "conversation_id": "CONV0345",
+    "student_id": "STU0112",
+    "lead_id": "LED0076",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-26T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0346",
+    "student_id": "STU0081",
+    "lead_id": "LED0211",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Full Stack Development?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-27T11:30:00"
+  },
+  {
+    "conversation_id": "CONV0347",
+    "student_id": "STU0077",
+    "lead_id": "LED0147",
+    "sender_type": "agent",
+    "message_text": "I am interested in Java Programming. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-26T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0348",
+    "student_id": "STU0175",
+    "lead_id": "LED0123",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for NEET Foundation.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-17T11:20:00"
+  },
+  {
+    "conversation_id": "CONV0349",
+    "student_id": "STU0157",
+    "lead_id": "LED0249",
+    "sender_type": "agent",
+    "message_text": "The Full Stack Development course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-12-04T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0350",
+    "student_id": "STU0166",
+    "lead_id": "LED0082",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Data Analytics course.",
+    "channel": "email",
+    "created_at": "2026-12-09T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0351",
+    "student_id": "STU0045",
+    "lead_id": "LED0282",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Web Development course.",
+    "channel": "website",
+    "created_at": "2026-11-17T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0352",
+    "student_id": "STU0099",
+    "lead_id": "LED0029",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Full Stack Development?",
+    "channel": "website",
+    "created_at": "2026-12-07T17:20:00"
+  },
+  {
+    "conversation_id": "CONV0353",
+    "student_id": "STU0118",
+    "lead_id": "LED0209",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-11-26T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0354",
+    "student_id": "STU0197",
+    "lead_id": "LED0072",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-24T16:00:00"
+  },
+  {
+    "conversation_id": "CONV0355",
+    "student_id": "STU0003",
+    "lead_id": "LED0298",
+    "sender_type": "counsellor",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-09T15:00:00"
+  },
+  {
+    "conversation_id": "CONV0356",
+    "student_id": "STU0074",
+    "lead_id": "LED0063",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-07T17:50:00"
+  },
+  {
+    "conversation_id": "CONV0357",
+    "student_id": "STU0142",
+    "lead_id": "LED0121",
+    "sender_type": "counsellor",
+    "message_text": "Please tell me the course fee for Digital Marketing.",
+    "channel": "website",
+    "created_at": "2026-12-13T09:10:00"
+  },
+  {
+    "conversation_id": "CONV0358",
+    "student_id": "STU0085",
+    "lead_id": "LED0141",
+    "sender_type": "student",
+    "message_text": "I am interested in Data Analytics. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-20T17:00:00"
+  },
+  {
+    "conversation_id": "CONV0359",
+    "student_id": "STU0116",
+    "lead_id": "LED0274",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Machine Learning?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-07T16:30:00"
+  },
+  {
+    "conversation_id": "CONV0360",
+    "student_id": "STU0145",
+    "lead_id": "LED0127",
+    "sender_type": "counsellor",
+    "message_text": "Is there a demo class available for Python Programming?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0361",
+    "student_id": "STU0157",
+    "lead_id": "LED0158",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-12-16T19:50:00"
+  },
+  {
+    "conversation_id": "CONV0362",
+    "student_id": "STU0175",
+    "lead_id": "LED0123",
+    "sender_type": "student",
+    "message_text": "The NEET Foundation course runs for 36 weeks. Would you like help checking demo sessions?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-08T18:50:00"
+  },
+  {
+    "conversation_id": "CONV0363",
+    "student_id": "STU0074",
+    "lead_id": "LED0063",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Digital Marketing.",
+    "channel": "website",
+    "created_at": "2026-11-20T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0364",
+    "student_id": "STU0097",
+    "lead_id": "LED0202",
+    "sender_type": "counsellor",
+    "message_text": "I am interested in Tally with GST. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-08T09:10:00"
+  },
+  {
+    "conversation_id": "CONV0365",
+    "student_id": "STU0080",
+    "lead_id": "LED0108",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for NEET Foundation?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-18T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0366",
+    "student_id": "STU0118",
+    "lead_id": "LED0209",
+    "sender_type": "agent",
+    "message_text": "I am interested in Data Analytics. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-20T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0367",
+    "student_id": "STU0084",
+    "lead_id": "LED0212",
+    "sender_type": "counsellor",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-11-25T14:00:00"
+  },
+  {
+    "conversation_id": "CONV0368",
+    "student_id": "STU0150",
+    "lead_id": "LED0134",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-04T17:50:00"
+  },
+  {
+    "conversation_id": "CONV0369",
+    "student_id": "STU0109",
+    "lead_id": "LED0168",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Web Development course.",
+    "channel": "email",
+    "created_at": "2026-11-23T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0370",
+    "student_id": "STU0155",
+    "lead_id": "LED0095",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-12-13T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0371",
+    "student_id": "STU0184",
+    "lead_id": "LED0157",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Full Stack Development?",
+    "channel": "email",
+    "created_at": "2026-12-14T10:10:00"
+  },
+  {
+    "conversation_id": "CONV0372",
+    "student_id": "STU0018",
+    "lead_id": "LED0067",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-04T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0373",
+    "student_id": "STU0102",
+    "lead_id": "LED0245",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Machine Learning?",
+    "channel": "email",
+    "created_at": "2026-12-09T10:50:00"
+  },
+  {
+    "conversation_id": "CONV0374",
+    "student_id": "STU0109",
+    "lead_id": "LED0168",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Web Development.",
+    "channel": "website",
+    "created_at": "2026-12-15T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0375",
+    "student_id": "STU0097",
+    "lead_id": "LED0202",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-10T08:00:00"
+  },
+  {
+    "conversation_id": "CONV0376",
+    "student_id": "STU0178",
+    "lead_id": "LED0118",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-11T12:50:00"
+  },
+  {
+    "conversation_id": "CONV0377",
+    "student_id": "STU0071",
+    "lead_id": "LED0026",
+    "sender_type": "student",
+    "message_text": "The Tally with GST course runs for 8 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-11-28T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0378",
+    "student_id": "STU0009",
+    "lead_id": "LED0189",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-14T08:50:00"
+  },
+  {
+    "conversation_id": "CONV0379",
+    "student_id": "STU0048",
+    "lead_id": "LED0223",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-21T18:30:00"
+  },
+  {
+    "conversation_id": "CONV0380",
+    "student_id": "STU0099",
+    "lead_id": "LED0115",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for Digital Marketing.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-17T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0381",
+    "student_id": "STU0004",
+    "lead_id": "LED0254",
+    "sender_type": "student",
+    "message_text": "The Web Development course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-11-20T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0382",
+    "student_id": "STU0054",
+    "lead_id": "LED0145",
+    "sender_type": "agent",
+    "message_text": "Please tell me the course fee for NEET Foundation.",
+    "channel": "website",
+    "created_at": "2026-12-04T10:30:00"
+  },
+  {
+    "conversation_id": "CONV0383",
+    "student_id": "STU0032",
+    "lead_id": "LED0015",
+    "sender_type": "student",
+    "message_text": "I am interested in Banking Exam Preparation. What are the next steps?",
+    "channel": "website",
+    "created_at": "2026-12-10T17:30:00"
+  },
+  {
+    "conversation_id": "CONV0384",
+    "student_id": "STU0003",
+    "lead_id": "LED0190",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-03T09:00:00"
+  },
+  {
+    "conversation_id": "CONV0385",
+    "student_id": "STU0041",
+    "lead_id": "LED0069",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-05T18:10:00"
+  },
+  {
+    "conversation_id": "CONV0386",
+    "student_id": "STU0070",
+    "lead_id": "LED0197",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-11-28T12:00:00"
+  },
+  {
+    "conversation_id": "CONV0387",
+    "student_id": "STU0008",
+    "lead_id": "LED0286",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-18T11:30:00"
+  },
+  {
+    "conversation_id": "CONV0388",
+    "student_id": "STU0030",
+    "lead_id": "LED0024",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-28T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0389",
+    "student_id": "STU0003",
+    "lead_id": "LED0190",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T17:10:00"
+  },
+  {
+    "conversation_id": "CONV0390",
+    "student_id": "STU0086",
+    "lead_id": "LED0087",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-11-19T15:10:00"
+  },
+  {
+    "conversation_id": "CONV0391",
+    "student_id": "STU0180",
+    "lead_id": "LED0163",
+    "sender_type": "agent",
+    "message_text": "The NEET Foundation course runs for 36 weeks. Would you like help checking demo sessions?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-13T12:00:00"
+  },
+  {
+    "conversation_id": "CONV0392",
+    "student_id": "STU0008",
+    "lead_id": "LED0023",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-20T12:50:00"
+  },
+  {
+    "conversation_id": "CONV0393",
+    "student_id": "STU0018",
+    "lead_id": "LED0221",
+    "sender_type": "student",
+    "message_text": "I am interested in Machine Learning. What are the next steps?",
+    "channel": "email",
+    "created_at": "2026-11-28T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0394",
+    "student_id": "STU0041",
+    "lead_id": "LED0161",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Tally with GST?",
+    "channel": "website",
+    "created_at": "2026-12-07T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0395",
+    "student_id": "STU0125",
+    "lead_id": "LED0285",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-11-27T20:30:00"
+  },
+  {
+    "conversation_id": "CONV0396",
+    "student_id": "STU0116",
+    "lead_id": "LED0097",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Web Development.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-12T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0397",
+    "student_id": "STU0130",
+    "lead_id": "LED0084",
+    "sender_type": "agent",
+    "message_text": "The Full Stack Development course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-14T15:00:00"
+  },
+  {
+    "conversation_id": "CONV0398",
+    "student_id": "STU0192",
+    "lead_id": "LED0183",
+    "sender_type": "counsellor",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-02T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0399",
+    "student_id": "STU0112",
+    "lead_id": "LED0076",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Digital Marketing?",
+    "channel": "website",
+    "created_at": "2026-12-11T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0400",
+    "student_id": "STU0096",
+    "lead_id": "LED0261",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-11-19T18:40:00"
+  },
+  {
+    "conversation_id": "CONV0401",
+    "student_id": "STU0099",
+    "lead_id": "LED0299",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the Banking Exam Preparation course.",
+    "channel": "website",
+    "created_at": "2026-12-01T20:40:00"
+  },
+  {
+    "conversation_id": "CONV0402",
+    "student_id": "STU0105",
+    "lead_id": "LED0214",
+    "sender_type": "counsellor",
+    "message_text": "Please tell me the course fee for Banking Exam Preparation.",
+    "channel": "website",
+    "created_at": "2026-11-23T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0403",
+    "student_id": "STU0074",
+    "lead_id": "LED0169",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-26T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0404",
+    "student_id": "STU0030",
+    "lead_id": "LED0055",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Data Analytics?",
+    "channel": "email",
+    "created_at": "2026-12-17T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0405",
+    "student_id": "STU0020",
+    "lead_id": "LED0246",
+    "sender_type": "agent",
+    "message_text": "I am interested in Full Stack Development. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-28T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0406",
+    "student_id": "STU0008",
+    "lead_id": "LED0023",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-12-07T19:50:00"
+  },
+  {
+    "conversation_id": "CONV0407",
+    "student_id": "STU0018",
+    "lead_id": "LED0067",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-22T18:20:00"
+  },
+  {
+    "conversation_id": "CONV0408",
+    "student_id": "STU0099",
+    "lead_id": "LED0029",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-11-17T17:30:00"
+  },
+  {
+    "conversation_id": "CONV0409",
+    "student_id": "STU0132",
+    "lead_id": "LED0205",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Tally with GST.",
+    "channel": "website",
+    "created_at": "2026-11-17T20:30:00"
+  },
+  {
+    "conversation_id": "CONV0410",
+    "student_id": "STU0161",
+    "lead_id": "LED0011",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Java Programming?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-05T20:30:00"
+  },
+  {
+    "conversation_id": "CONV0411",
+    "student_id": "STU0198",
+    "lead_id": "LED0079",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-22T14:50:00"
+  },
+  {
+    "conversation_id": "CONV0412",
+    "student_id": "STU0041",
+    "lead_id": "LED0068",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Web Development?",
+    "channel": "website",
+    "created_at": "2026-11-21T13:40:00"
+  },
+  {
+    "conversation_id": "CONV0413",
+    "student_id": "STU0036",
+    "lead_id": "LED0251",
+    "sender_type": "student",
+    "message_text": "The Java Programming course runs for 14 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-02T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0414",
+    "student_id": "STU0166",
+    "lead_id": "LED0217",
+    "sender_type": "student",
+    "message_text": "The Digital Marketing course runs for 10 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-11-22T13:40:00"
+  },
+  {
+    "conversation_id": "CONV0415",
+    "student_id": "STU0048",
+    "lead_id": "LED0223",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Tally with GST?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0416",
+    "student_id": "STU0099",
+    "lead_id": "LED0115",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-13T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0417",
+    "student_id": "STU0002",
+    "lead_id": "LED0269",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-04T09:30:00"
+  },
+  {
+    "conversation_id": "CONV0418",
+    "student_id": "STU0200",
+    "lead_id": "LED0077",
+    "sender_type": "counsellor",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-11-19T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0419",
+    "student_id": "STU0039",
+    "lead_id": "LED0219",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Web Development course.",
+    "channel": "email",
+    "created_at": "2026-11-30T09:00:00"
+  },
+  {
+    "conversation_id": "CONV0420",
+    "student_id": "STU0187",
+    "lead_id": "LED0056",
+    "sender_type": "agent",
+    "message_text": "The NEET Foundation course runs for 36 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-14T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0421",
+    "student_id": "STU0006",
+    "lead_id": "LED0292",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-09T17:00:00"
+  },
+  {
+    "conversation_id": "CONV0422",
+    "student_id": "STU0022",
+    "lead_id": "LED0009",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-03T10:10:00"
+  },
+  {
+    "conversation_id": "CONV0423",
+    "student_id": "STU0030",
+    "lead_id": "LED0024",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-08T13:40:00"
+  },
+  {
+    "conversation_id": "CONV0424",
+    "student_id": "STU0194",
+    "lead_id": "LED0233",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-28T20:20:00"
+  },
+  {
+    "conversation_id": "CONV0425",
+    "student_id": "STU0073",
+    "lead_id": "LED0096",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Data Analytics?",
+    "channel": "email",
+    "created_at": "2026-11-24T17:20:00"
+  },
+  {
+    "conversation_id": "CONV0426",
+    "student_id": "STU0030",
+    "lead_id": "LED0055",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Data Analytics course.",
+    "channel": "website",
+    "created_at": "2026-12-17T14:00:00"
+  },
+  {
+    "conversation_id": "CONV0427",
+    "student_id": "STU0153",
+    "lead_id": "LED0088",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-25T14:50:00"
+  },
+  {
+    "conversation_id": "CONV0428",
+    "student_id": "STU0056",
+    "lead_id": "LED0250",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-12-06T19:50:00"
+  },
+  {
+    "conversation_id": "CONV0429",
+    "student_id": "STU0022",
+    "lead_id": "LED0203",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Machine Learning?",
+    "channel": "website",
+    "created_at": "2026-12-13T10:00:00"
+  },
+  {
+    "conversation_id": "CONV0430",
+    "student_id": "STU0183",
+    "lead_id": "LED0058",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-11T08:10:00"
+  },
+  {
+    "conversation_id": "CONV0431",
+    "student_id": "STU0104",
+    "lead_id": "LED0075",
+    "sender_type": "agent",
+    "message_text": "The Python Programming course runs for 12 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-11-21T18:40:00"
+  },
+  {
+    "conversation_id": "CONV0432",
+    "student_id": "STU0095",
+    "lead_id": "LED0045",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-13T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0433",
+    "student_id": "STU0081",
+    "lead_id": "LED0060",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Tally with GST?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0434",
+    "student_id": "STU0148",
+    "lead_id": "LED0242",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-29T11:10:00"
+  },
+  {
+    "conversation_id": "CONV0435",
+    "student_id": "STU0006",
+    "lead_id": "LED0292",
+    "sender_type": "agent",
+    "message_text": "The Full Stack Development course runs for 24 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-12-16T13:00:00"
+  },
+  {
+    "conversation_id": "CONV0436",
+    "student_id": "STU0133",
+    "lead_id": "LED0222",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-24T17:40:00"
+  },
+  {
+    "conversation_id": "CONV0437",
+    "student_id": "STU0165",
+    "lead_id": "LED0284",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the NEET Foundation course.",
+    "channel": "email",
+    "created_at": "2026-12-02T14:30:00"
+  },
+  {
+    "conversation_id": "CONV0438",
+    "student_id": "STU0056",
+    "lead_id": "LED0250",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Data Analytics course.",
+    "channel": "email",
+    "created_at": "2026-12-01T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0439",
+    "student_id": "STU0158",
+    "lead_id": "LED0162",
+    "sender_type": "agent",
+    "message_text": "I am interested in Java Programming. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-19T18:30:00"
+  },
+  {
+    "conversation_id": "CONV0440",
+    "student_id": "STU0081",
+    "lead_id": "LED0060",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0441",
+    "student_id": "STU0161",
+    "lead_id": "LED0011",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-11T15:20:00"
+  },
+  {
+    "conversation_id": "CONV0442",
+    "student_id": "STU0175",
+    "lead_id": "LED0119",
+    "sender_type": "agent",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-18T18:20:00"
+  },
+  {
+    "conversation_id": "CONV0443",
+    "student_id": "STU0125",
+    "lead_id": "LED0240",
+    "sender_type": "student",
+    "message_text": "I am interested in Web Development. What are the next steps?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0444",
+    "student_id": "STU0185",
+    "lead_id": "LED0185",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Banking Exam Preparation?",
+    "channel": "email",
+    "created_at": "2026-11-28T11:20:00"
+  },
+  {
+    "conversation_id": "CONV0445",
+    "student_id": "STU0095",
+    "lead_id": "LED0045",
+    "sender_type": "agent",
+    "message_text": "Is there a demo class available for Machine Learning?",
+    "channel": "email",
+    "created_at": "2026-12-12T11:10:00"
+  },
+  {
+    "conversation_id": "CONV0446",
+    "student_id": "STU0200",
+    "lead_id": "LED0252",
+    "sender_type": "student",
+    "message_text": "The Python Programming course runs for 12 weeks. Would you like help checking demo sessions?",
+    "channel": "website",
+    "created_at": "2026-11-17T15:20:00"
+  },
+  {
+    "conversation_id": "CONV0447",
+    "student_id": "STU0080",
+    "lead_id": "LED0108",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the NEET Foundation course.",
+    "channel": "email",
+    "created_at": "2026-12-06T12:20:00"
+  },
+  {
+    "conversation_id": "CONV0448",
+    "student_id": "STU0166",
+    "lead_id": "LED0082",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-16T20:00:00"
+  },
+  {
+    "conversation_id": "CONV0449",
+    "student_id": "STU0018",
+    "lead_id": "LED0221",
+    "sender_type": "student",
+    "message_text": "Please tell me the course fee for Machine Learning.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-14T16:10:00"
+  },
+  {
+    "conversation_id": "CONV0450",
+    "student_id": "STU0128",
+    "lead_id": "LED0133",
+    "sender_type": "counsellor",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-23T08:40:00"
+  },
+  {
+    "conversation_id": "CONV0451",
+    "student_id": "STU0187",
+    "lead_id": "LED0078",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-11-28T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0452",
+    "student_id": "STU0071",
+    "lead_id": "LED0026",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-11-22T15:00:00"
+  },
+  {
+    "conversation_id": "CONV0453",
+    "student_id": "STU0071",
+    "lead_id": "LED0053",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "email",
+    "created_at": "2026-12-01T09:10:00"
+  },
+  {
+    "conversation_id": "CONV0454",
+    "student_id": "STU0024",
+    "lead_id": "LED0061",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-12T19:20:00"
+  },
+  {
+    "conversation_id": "CONV0455",
+    "student_id": "STU0047",
+    "lead_id": "LED0227",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-24T09:10:00"
+  },
+  {
+    "conversation_id": "CONV0456",
+    "student_id": "STU0128",
+    "lead_id": "LED0187",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for NEET Foundation?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-14T11:30:00"
+  },
+  {
+    "conversation_id": "CONV0457",
+    "student_id": "STU0185",
+    "lead_id": "LED0004",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "website",
+    "created_at": "2026-12-07T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0458",
+    "student_id": "STU0174",
+    "lead_id": "LED0044",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-11-23T14:20:00"
+  },
+  {
+    "conversation_id": "CONV0459",
+    "student_id": "STU0165",
+    "lead_id": "LED0126",
+    "sender_type": "student",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "website",
+    "created_at": "2026-12-04T20:10:00"
+  },
+  {
+    "conversation_id": "CONV0460",
+    "student_id": "STU0080",
+    "lead_id": "LED0220",
+    "sender_type": "student",
+    "message_text": "The Web Development course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-11-19T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0461",
+    "student_id": "STU0005",
+    "lead_id": "LED0186",
+    "sender_type": "counsellor",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-12-13T20:00:00"
+  },
+  {
+    "conversation_id": "CONV0462",
+    "student_id": "STU0083",
+    "lead_id": "LED0265",
+    "sender_type": "counsellor",
+    "message_text": "Could you share the duration and topics covered in Java Programming?",
+    "channel": "website",
+    "created_at": "2026-12-07T13:30:00"
+  },
+  {
+    "conversation_id": "CONV0463",
+    "student_id": "STU0048",
+    "lead_id": "LED0223",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Tally with GST course.",
+    "channel": "email",
+    "created_at": "2026-11-26T18:10:00"
+  },
+  {
+    "conversation_id": "CONV0464",
+    "student_id": "STU0026",
+    "lead_id": "LED0030",
+    "sender_type": "counsellor",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-22T18:40:00"
+  },
+  {
+    "conversation_id": "CONV0465",
+    "student_id": "STU0019",
+    "lead_id": "LED0215",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-11-25T16:20:00"
+  },
+  {
+    "conversation_id": "CONV0466",
+    "student_id": "STU0041",
+    "lead_id": "LED0161",
+    "sender_type": "counsellor",
+    "message_text": "Hi, I would like to know more about the Tally with GST course.",
+    "channel": "email",
+    "created_at": "2026-11-21T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0467",
+    "student_id": "STU0112",
+    "lead_id": "LED0076",
+    "sender_type": "agent",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-11-27T11:40:00"
+  },
+  {
+    "conversation_id": "CONV0468",
+    "student_id": "STU0047",
+    "lead_id": "LED0227",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-05T20:10:00"
+  },
+  {
+    "conversation_id": "CONV0469",
+    "student_id": "STU0174",
+    "lead_id": "LED0044",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-05T19:50:00"
+  },
+  {
+    "conversation_id": "CONV0470",
+    "student_id": "STU0197",
+    "lead_id": "LED0065",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-12-08T11:00:00"
+  },
+  {
+    "conversation_id": "CONV0471",
+    "student_id": "STU0166",
+    "lead_id": "LED0283",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-11-23T18:10:00"
+  },
+  {
+    "conversation_id": "CONV0472",
+    "student_id": "STU0032",
+    "lead_id": "LED0015",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-29T12:10:00"
+  },
+  {
+    "conversation_id": "CONV0473",
+    "student_id": "STU0166",
+    "lead_id": "LED0217",
+    "sender_type": "counsellor",
+    "message_text": "Could you share the duration and topics covered in Digital Marketing?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T08:20:00"
+  },
+  {
+    "conversation_id": "CONV0474",
+    "student_id": "STU0004",
+    "lead_id": "LED0260",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "whatsapp",
+    "created_at": "2026-11-23T18:00:00"
+  },
+  {
+    "conversation_id": "CONV0475",
+    "student_id": "STU0083",
+    "lead_id": "LED0153",
+    "sender_type": "agent",
+    "message_text": "Hi, I would like to know more about the Machine Learning course.",
+    "channel": "email",
+    "created_at": "2026-12-03T13:10:00"
+  },
+  {
+    "conversation_id": "CONV0476",
+    "student_id": "STU0003",
+    "lead_id": "LED0298",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-11-26T16:40:00"
+  },
+  {
+    "conversation_id": "CONV0477",
+    "student_id": "STU0066",
+    "lead_id": "LED0180",
+    "sender_type": "student",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "email",
+    "created_at": "2026-11-22T19:40:00"
+  },
+  {
+    "conversation_id": "CONV0478",
+    "student_id": "STU0197",
+    "lead_id": "LED0072",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-24T11:00:00"
+  },
+  {
+    "conversation_id": "CONV0479",
+    "student_id": "STU0083",
+    "lead_id": "LED0265",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-12-03T09:10:00"
+  },
+  {
+    "conversation_id": "CONV0480",
+    "student_id": "STU0003",
+    "lead_id": "LED0218",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Data Analytics?",
+    "channel": "website",
+    "created_at": "2026-12-15T08:30:00"
+  },
+  {
+    "conversation_id": "CONV0481",
+    "student_id": "STU0041",
+    "lead_id": "LED0244",
+    "sender_type": "student",
+    "message_text": "Could you share the duration and topics covered in Machine Learning?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T18:40:00"
+  },
+  {
+    "conversation_id": "CONV0482",
+    "student_id": "STU0169",
+    "lead_id": "LED0287",
+    "sender_type": "agent",
+    "message_text": "The Java Programming course runs for 14 weeks. Would you like help checking demo sessions?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-20T12:40:00"
+  },
+  {
+    "conversation_id": "CONV0483",
+    "student_id": "STU0166",
+    "lead_id": "LED0217",
+    "sender_type": "counsellor",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-18T15:50:00"
+  },
+  {
+    "conversation_id": "CONV0484",
+    "student_id": "STU0130",
+    "lead_id": "LED0084",
+    "sender_type": "student",
+    "message_text": "Is there a demo class available for Full Stack Development?",
+    "channel": "website",
+    "created_at": "2026-12-02T19:30:00"
+  },
+  {
+    "conversation_id": "CONV0485",
+    "student_id": "STU0095",
+    "lead_id": "LED0263",
+    "sender_type": "agent",
+    "message_text": "Could you share the duration and topics covered in Full Stack Development?",
+    "channel": "whatsapp",
+    "created_at": "2026-11-25T11:30:00"
+  },
+  {
+    "conversation_id": "CONV0486",
+    "student_id": "STU0196",
+    "lead_id": "LED0017",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "whatsapp",
+    "created_at": "2026-12-06T09:40:00"
+  },
+  {
+    "conversation_id": "CONV0487",
+    "student_id": "STU0126",
+    "lead_id": "LED0057",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "website",
+    "created_at": "2026-12-08T08:40:00"
+  },
+  {
+    "conversation_id": "CONV0488",
+    "student_id": "STU0024",
+    "lead_id": "LED0061",
+    "sender_type": "student",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "website",
+    "created_at": "2026-12-08T12:30:00"
+  },
+  {
+    "conversation_id": "CONV0489",
+    "student_id": "STU0118",
+    "lead_id": "LED0074",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-04T08:20:00"
+  },
+  {
+    "conversation_id": "CONV0490",
+    "student_id": "STU0021",
+    "lead_id": "LED0111",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-02T08:00:00"
+  },
+  {
+    "conversation_id": "CONV0491",
+    "student_id": "STU0077",
+    "lead_id": "LED0179",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "whatsapp",
+    "created_at": "2026-12-04T15:40:00"
+  },
+  {
+    "conversation_id": "CONV0492",
+    "student_id": "STU0080",
+    "lead_id": "LED0290",
+    "sender_type": "agent",
+    "message_text": "Thanks for the information. I will check my schedule.",
+    "channel": "email",
+    "created_at": "2026-11-22T14:30:00"
+  },
+  {
+    "conversation_id": "CONV0493",
+    "student_id": "STU0041",
+    "lead_id": "LED0068",
+    "sender_type": "agent",
+    "message_text": "Would you prefer a weekday or weekend demo session?",
+    "channel": "email",
+    "created_at": "2026-11-27T15:30:00"
+  },
+  {
+    "conversation_id": "CONV0494",
+    "student_id": "STU0168",
+    "lead_id": "LED0230",
+    "sender_type": "student",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "email",
+    "created_at": "2026-12-07T09:40:00"
+  },
+  {
+    "conversation_id": "CONV0495",
+    "student_id": "STU0113",
+    "lead_id": "LED0210",
+    "sender_type": "student",
+    "message_text": "The Web Development course runs for 16 weeks. Would you like help checking demo sessions?",
+    "channel": "email",
+    "created_at": "2026-12-07T16:00:00"
+  },
+  {
+    "conversation_id": "CONV0496",
+    "student_id": "STU0047",
+    "lead_id": "LED0227",
+    "sender_type": "agent",
+    "message_text": "Your demo request has been recorded. The team will confirm the available slot.",
+    "channel": "website",
+    "created_at": "2026-12-15T10:50:00"
+  },
+  {
+    "conversation_id": "CONV0497",
+    "student_id": "STU0096",
+    "lead_id": "LED0293",
+    "sender_type": "agent",
+    "message_text": "Would you like a counsellor to explain the course and admission process?",
+    "channel": "website",
+    "created_at": "2026-12-08T16:50:00"
+  },
+  {
+    "conversation_id": "CONV0498",
+    "student_id": "STU0169",
+    "lead_id": "LED0287",
+    "sender_type": "student",
+    "message_text": "I have shared your question with an admissions counsellor for confirmation.",
+    "channel": "email",
+    "created_at": "2026-11-30T17:00:00"
+  },
+  {
+    "conversation_id": "CONV0499",
+    "student_id": "STU0119",
+    "lead_id": "LED0268",
+    "sender_type": "student",
+    "message_text": "I can help with course details and demo booking. Which timing works for you?",
+    "channel": "email",
+    "created_at": "2026-12-01T08:00:00"
+  },
+  {
+    "conversation_id": "CONV0500",
+    "student_id": "STU0112",
+    "lead_id": "LED0273",
+    "sender_type": "student",
+    "message_text": "Hi, I would like to know more about the Full Stack Development course.",
+    "channel": "website",
+    "created_at": "2026-12-09T20:10:00"
+  }
+]

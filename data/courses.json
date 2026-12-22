@@ -1,0 +1,92 @@
+[
+  {
+    "course_id": "CRS001",
+    "course_name": "Python Programming",
+    "category": "Programming",
+    "duration_weeks": 12,
+    "fees_inr": 15000,
+    "description": "Beginner-friendly Python, problem solving and practical projects.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS002",
+    "course_name": "Data Analytics",
+    "category": "Analytics",
+    "duration_weeks": 16,
+    "fees_inr": 22000,
+    "description": "Excel, SQL, Python and dashboard-based analytics projects.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS003",
+    "course_name": "Full Stack Development",
+    "category": "Development",
+    "duration_weeks": 24,
+    "fees_inr": 35000,
+    "description": "Frontend, backend, databases and deployment fundamentals.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS004",
+    "course_name": "Java Programming",
+    "category": "Programming",
+    "duration_weeks": 14,
+    "fees_inr": 18000,
+    "description": "Core Java, object-oriented programming and coding practice.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS005",
+    "course_name": "Machine Learning",
+    "category": "AI and ML",
+    "duration_weeks": 20,
+    "fees_inr": 32000,
+    "description": "Supervised learning, model evaluation and applied projects.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS006",
+    "course_name": "Web Development",
+    "category": "Development",
+    "duration_weeks": 16,
+    "fees_inr": 24000,
+    "description": "HTML, CSS, JavaScript and responsive website development.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS007",
+    "course_name": "Tally with GST",
+    "category": "Commerce",
+    "duration_weeks": 8,
+    "fees_inr": 9000,
+    "description": "Accounting fundamentals, Tally workflows and GST practice.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS008",
+    "course_name": "Banking Exam Preparation",
+    "category": "Competitive Exams",
+    "duration_weeks": 24,
+    "fees_inr": 12000,
+    "description": "Quantitative aptitude, reasoning, English and mock tests.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS009",
+    "course_name": "NEET Foundation",
+    "category": "Competitive Exams",
+    "duration_weeks": 36,
+    "fees_inr": 28000,
+    "description": "Concept-focused biology, chemistry and physics preparation.",
+    "is_active": true
+  },
+  {
+    "course_id": "CRS010",
+    "course_name": "Digital Marketing",
+    "category": "Marketing",
+    "duration_weeks": 10,
+    "fees_inr": 16000,
+    "description": "SEO, social media, paid campaigns and campaign analytics.",
+    "is_active": true
+  }
+]
