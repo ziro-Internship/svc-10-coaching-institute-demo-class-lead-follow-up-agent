@@ -1,6 +1,7 @@
 
 """Project documentation retrieval tool."""
 
+import re
 from pathlib import Path
 
 from langchain_core.tools import tool
@@ -12,25 +13,50 @@ DOCUMENTS = [
     "README.md",
     "DATA_SCHEMA.md",
     "DATA_CARD.md",
-    "DESIGN.md"
+    "DESIGN.md",
 ]
 
 
-@tool
-def search_project_documents(query: str) -> str:
-    """Search project documentation for relevant information.
+STOP_WORDS = {
+    "the", "is", "are", "a", "an", "and", "or",
+    "what", "how", "where", "when", "which",
+    "can", "could", "would", "should", "tell",
+    "me", "about", "please", "explain", "for",
+    "from", "with", "does", "do", "this", "that",
+}
 
-    Returns matching document names and relevant text snippets.
-    """
 
-    query = query.strip().lower()
+def tokenize(text: str) -> set[str]:
+    """Convert text into normalized searchable words."""
 
-    if not query:
-        return "Please provide a search query."
+    words = re.findall(r"[a-zA-Z0-9]+", text.lower())
 
-    matches = []
+    normalized = set()
+
+    for word in words:
+        if word.endswith("ies") and len(word) > 4:
+            word = word[:-3] + "y"
+        elif word.endswith("s") and not word.endswith("ss") and len(word) > 3:
+            word = word[:-1]
+
+        if word not in STOP_WORDS:
+            normalized.add(word)
+
+    return normalized
+
+
+def retrieve_documents(query: str, limit: int = 5) -> list[dict]:
+    """Retrieve relevant document snippets using keyword scoring."""
+
+    query_terms = tokenize(query)
+
+    if not query_terms:
+        return []
+
+    results = []
 
     for filename in DOCUMENTS:
+
         path = PROJECT_ROOT / filename
 
         if not path.exists():
@@ -43,25 +69,54 @@ def search_project_documents(query: str) -> str:
         except OSError:
             continue
 
-        matching_lines = []
-
         for index, line in enumerate(lines):
-            if query in line.lower():
-                matching_lines.append({
-                    "line": index + 1,
-                    "content": line.strip()
-                })
 
-            if len(matching_lines) >= 5:
-                break
+            line_terms = tokenize(line)
 
-        if matching_lines:
-            matches.append({
+            overlap = query_terms.intersection(line_terms)
+
+            if not overlap:
+                continue
+
+            score = len(overlap)
+
+            if query.lower() in line.lower():
+                score += 2
+
+            results.append({
                 "document": filename,
-                "matches": matching_lines
+                "line": index + 1,
+                "score": score,
+                "content": line.strip()
             })
 
-    if not matches:
+    results.sort(
+        key=lambda item: item["score"],
+        reverse=True
+    )
+
+    return results[:limit]
+
+
+@tool
+def search_project_documents(query: str) -> str:
+    """Search project documentation for relevant information."""
+
+    if not query or not query.strip():
+        return "Please provide a search query."
+
+    results = retrieve_documents(query)
+
+    if not results:
         return "No relevant documentation found."
 
-    return str(matches)
+    output = []
+
+    for result in results:
+        output.append(
+            f"Document: {result['document']}\n"
+            f"Line: {result['line']}\n"
+            f"Information: {result['content']}"
+        )
+
+    return "\n\n".join(output)
