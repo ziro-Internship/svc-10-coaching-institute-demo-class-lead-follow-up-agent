@@ -47,5 +47,6 @@ TOOLS = [
 # Tools requiring human approval.
 NEEDS_APPROVAL = {
     "send_message",
-    "book_demo_session"
+    "book_demo_session",
+    "prepare_payment_request"
 }

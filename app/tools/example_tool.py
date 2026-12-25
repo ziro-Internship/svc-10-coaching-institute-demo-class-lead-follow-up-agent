@@ -29,6 +29,34 @@ def lookup_record(query: str) -> str:
 
 @tool
 def send_message(to: str, text: str) -> str:
-    """Send a message to a person. Needs human approval before it runs."""
-    # Day 12: connect a real channel here (WhatsApp test number, Telegram, email...).
-    return f"(demo) message to {to}: {text}"
+    """Send a simulated message after human approval."""
+
+    recipient = to.strip()
+    message = text.strip()
+
+    if not recipient:
+        return json.dumps({
+            "success": False,
+            "error": "Recipient name is required."
+        })
+
+    if not message:
+        return json.dumps({
+            "success": False,
+            "error": "Message content is required."
+        })
+
+    if len(recipient) > 100:
+        return json.dumps({
+            "success": False,
+            "error": "Recipient name is too long."
+        })
+
+    if len(message) > 2000:
+        return json.dumps({
+            "success": False,
+            "error": "Message exceeds the 2000 character limit."
+        })
+
+    # Demo only. No actual message is sent.
+    return f"(demo) message to {recipient}: {message}"
