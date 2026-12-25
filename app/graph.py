@@ -53,8 +53,10 @@ def build_graph(llm=None, checkpointer=None):
                 "last_error": str(error),
                 "messages": [
                     AIMessage(
-                        content="I encountered an error. "
-                        "Please contact an admissions counsellor."
+                        content=(
+                            "I encountered an error. "
+                            "Please contact an admissions counsellor."
+                        )
                     )
                 ]
             }
@@ -75,26 +77,85 @@ def build_graph(llm=None, checkpointer=None):
 
         return END
 
-    # NODE 3: Human approval check.
+    # NODE 3: Human approval and guardrail checks.
     def approval(state: AgentState):
 
         last_message = state["messages"][-1]
-
         tool_calls = last_message.tool_calls
 
+        # Identify tools that require human approval.
         risky_calls = [
             call
             for call in tool_calls
             if call["name"] in NEEDS_APPROVAL
         ]
 
-        if risky_calls and not state.get("approved", False):
+        pending_action = state.get("pending_action")
+        approved = state.get("approved", False)
+
+        # Safe tools can execute without human approval.
+        if not risky_calls:
 
             return {
-                "pending_action": risky_calls[0],
+                "pending_action": None,
+                "approved": False,
+                "route_status": "executing_tools"
+            }
+
+        # Guardrail: Do not execute multiple risky actions
+        # in the same batch.
+        if len(risky_calls) > 1:
+
+            return {
+                "pending_action": None,
+                "approved": False,
+                "route_status": "blocked",
+                "messages": [
+                    AIMessage(
+                        content=(
+                            "Multiple approval-required actions "
+                            "were requested together. Please "
+                            "handle one action at a time."
+                        )
+                    )
+                ]
+            }
+
+        current_action = risky_calls[0]
+
+        # Ask for human approval before execution.
+        if not approved:
+
+            return {
+                "pending_action": current_action,
                 "route_status": "waiting_for_approval"
             }
 
+        # Verify that the approval matches the exact
+        # action waiting for approval.
+        if (
+            not pending_action
+            or not current_action.get("id")
+            or pending_action.get("id") != current_action.get("id")
+            or pending_action.get("name") != current_action.get("name")
+        ):
+
+            return {
+                "pending_action": None,
+                "approved": False,
+                "route_status": "blocked",
+                "messages": [
+                    AIMessage(
+                        content=(
+                            "Approval could not be verified. "
+                            "The action has been blocked. "
+                            "Please submit the request again."
+                        )
+                    )
+                ]
+            }
+
+        # Approval is valid. Allow tool execution.
         return {
             "pending_action": None,
             "approved": False,
@@ -105,6 +166,9 @@ def build_graph(llm=None, checkpointer=None):
     def route_after_approval(state: AgentState):
 
         if state.get("pending_action"):
+            return END
+
+        if state.get("route_status") == "blocked":
             return END
 
         return "tools"
@@ -161,10 +225,14 @@ if __name__ == "__main__":
 
     while True:
 
-        user_input = input("\nStudent: ")
+        user_input = input("\nStudent: ").strip()
 
         if user_input.lower() in ["exit", "quit"]:
             break
+
+        if not user_input:
+            print("Please enter a message.")
+            continue
 
         result = graph.invoke(
             {
