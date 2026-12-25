@@ -45,6 +45,9 @@ def build_graph(llm=None, checkpointer=None):
             }
 
         except Exception as error:
+
+            print("\nDEBUG ERROR:", repr(error))
+
             return {
                 "route_status": "error",
                 "last_error": str(error),
