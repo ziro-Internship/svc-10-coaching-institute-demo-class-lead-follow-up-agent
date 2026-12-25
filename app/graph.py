@@ -199,4 +199,17 @@ if __name__ == "__main__":
                 print("Action cancelled.")
                 continue
 
-        print("\nAgent:", result["messages"][-1].content)
+        # Display clean text instead of Python content blocks.
+        content = result["messages"][-1].content
+
+        if isinstance(content, list):
+            text_response = "\n".join(
+                block["text"]
+                for block in content
+                if isinstance(block, dict)
+                and block.get("type") == "text"
+            )
+        else:
+            text_response = content
+
+        print("\nAgent:", text_response)
