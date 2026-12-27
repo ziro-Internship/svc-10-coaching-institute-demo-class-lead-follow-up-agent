@@ -9,6 +9,7 @@ from pydantic import BaseModel, Field, field_validator
 
 from app.graph import build_graph
 
+import logging
 
 load_dotenv()
 
@@ -17,6 +18,8 @@ app = FastAPI(
     description="Web Chat channel for the Coaching Institute Agent",
     version="1.0.0"
 )
+
+logger = logging.getLogger(__name__)
 
 graph = build_graph()
 
@@ -496,6 +499,7 @@ def health():
 # Chat endpoint
 # -----------------------------
 
+
 @app.post("/chat")
 def chat(body: ChatIn):
 
@@ -505,16 +509,29 @@ def chat(body: ChatIn):
         }
     }
 
-    out = graph.invoke(
-        {
-            "messages": [
-                HumanMessage(content=body.message)
-            ]
-        },
-        config
-    )
+    try:
+        out = graph.invoke(
+            {
+                "messages": [
+                    HumanMessage(content=body.message)
+                ]
+            },
+            config
+        )
 
-    return format_result(out)
+        return format_result(out)
+
+    except Exception:
+        logger.exception("Chat request failed")
+
+        raise HTTPException(
+            status_code=503,
+            detail=(
+                "The coaching assistant is temporarily unavailable. "
+                "Please try again."
+            )
+        )
+
 
 
 # -----------------------------

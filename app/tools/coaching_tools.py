@@ -10,30 +10,47 @@ DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 
 def load_records(filename: str) -> list:
-    """Load records from a JSON dataset."""
+    """Safely load valid dictionary records from a JSON dataset."""
+
     file_path = DATA_DIR / filename
 
-    if not file_path.exists():
-        return []
-
     try:
-        records = json.loads(file_path.read_text(encoding="utf-8"))
-    except (json.JSONDecodeError, OSError):
+        records = json.loads(
+            file_path.read_text(encoding="utf-8")
+        )
+    except (FileNotFoundError, OSError, json.JSONDecodeError):
         return []
 
-    return records if isinstance(records, list) else []
+    if not isinstance(records, list):
+        return []
+
+    return [
+        record for record in records
+        if isinstance(record, dict)
+    ]
+
+
+def valid_query(query):
+    """Validate and normalize search queries."""
+
+    if not isinstance(query, str):
+        return None
+
+    query = query.strip().lower()
+
+    if not query or len(query) > 200:
+        return None
+
+    return query
 
 
 @tool
 def lookup_lead(query: str) -> str:
-    """
-    Search student leads using lead ID, student name,
-    email, city, course name or lead status.
-    Returns matching lead information as JSON.
-    """
-    query = query.strip().lower()
+    """Search student leads using ID, name, email, city or course."""
 
-    if not query:
+    query = valid_query(query)
+
+    if query is None:
         return "[]"
 
     leads = load_records("leads.json")
@@ -41,40 +58,54 @@ def lookup_lead(query: str) -> str:
     courses = load_records("courses.json")
 
     student_map = {
-        student["student_id"]: student
+        student.get("student_id"): student
         for student in students
+        if student.get("student_id")
     }
 
     course_map = {
-        course["course_id"]: course
+        course.get("course_id"): course
         for course in courses
+        if course.get("course_id")
     }
 
     results = []
 
     for lead in leads:
-        student = student_map.get(lead["student_id"], {})
-        course = course_map.get(lead["course_id"], {})
 
-        searchable_text = " ".join([
-            lead.get("lead_id", ""),
-            student.get("full_name", ""),
-            student.get("email", ""),
-            student.get("city", ""),
-            course.get("course_name", ""),
-            lead.get("lead_status", ""),
-            lead.get("interest_level", "")
-        ]).lower()
+        student = student_map.get(
+            lead.get("student_id"), {}
+        )
+
+        course = course_map.get(
+            lead.get("course_id"), {}
+        )
+
+        searchable_text = " ".join(
+            str(value)
+            for value in [
+                lead.get("lead_id", ""),
+                student.get("full_name", ""),
+                student.get("email", ""),
+                student.get("city", ""),
+                course.get("course_name", ""),
+                lead.get("lead_status", ""),
+                lead.get("interest_level", "")
+            ]
+        ).lower()
 
         if query in searchable_text:
+
             results.append({
-                "lead_id": lead["lead_id"],
+                "lead_id": lead.get("lead_id"),
                 "student": student,
                 "course": course,
-                "lead_status": lead["lead_status"],
-                "interest_level": lead["interest_level"],
-                "lead_source": lead["lead_source"],
-                "assigned_counsellor": lead["assigned_counsellor"]
+                "lead_status": lead.get("lead_status"),
+                "interest_level": lead.get("interest_level"),
+                "lead_source": lead.get("lead_source"),
+                "assigned_counsellor": lead.get(
+                    "assigned_counsellor"
+                )
             })
 
         if len(results) >= 10:
@@ -85,28 +116,29 @@ def lookup_lead(query: str) -> str:
 
 @tool
 def search_courses(query: str) -> str:
-    """
-    Search active coaching institute courses by
-    course name, category or description.
-    Returns course details as JSON.
-    """
-    query = query.strip().lower()
+    """Search active coaching institute courses."""
 
-    if not query:
+    query = valid_query(query)
+
+    if query is None:
         return "[]"
 
     courses = load_records("courses.json")
     results = []
 
     for course in courses:
+
         if not course.get("is_active", False):
             continue
 
-        searchable_text = " ".join([
-            course.get("course_name", ""),
-            course.get("category", ""),
-            course.get("description", "")
-        ]).lower()
+        searchable_text = " ".join(
+            str(value)
+            for value in [
+                course.get("course_name", ""),
+                course.get("category", ""),
+                course.get("description", "")
+            ]
+        ).lower()
 
         if query in searchable_text:
             results.append(course)

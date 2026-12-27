@@ -29,26 +29,45 @@ MESSAGE_TEMPLATES = {
 }
 
 
+
 @tool
 def draft_followup_message(
     student_name: str,
     course_name: str,
     message_type: str
 ) -> str:
-    """Generate a personalized coaching institute follow-up message.
+    """Generate a personalized coaching institute follow-up message."""
 
-    Supported message types:
-    initial_enquiry, demo_reminder, post_demo,
-    enrolment_followup.
-    """
+    # Validate input types before using string methods.
+    if not all(
+        isinstance(value, str)
+        for value in (student_name, course_name, message_type)
+    ):
+        return json.dumps({
+            "success": False,
+            "error": "All inputs must be valid text."
+        })
 
     name = student_name.strip()
     course = course_name.strip()
+    message_type = message_type.strip()
 
     if not name or not course:
         return json.dumps({
             "success": False,
             "error": "Student name and course name are required."
+        })
+
+    if len(name) > 100:
+        return json.dumps({
+            "success": False,
+            "error": "Student name exceeds 100 characters."
+        })
+
+    if len(course) > 150:
+        return json.dumps({
+            "success": False,
+            "error": "Course name exceeds 150 characters."
         })
 
     if message_type not in MESSAGE_TEMPLATES:
@@ -61,6 +80,12 @@ def draft_followup_message(
         name=name,
         course=course
     )
+
+    if len(message) > 2000:
+        return json.dumps({
+            "success": False,
+            "error": "Generated message is too long."
+        })
 
     return json.dumps({
         "success": True,

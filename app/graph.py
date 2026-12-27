@@ -1,9 +1,11 @@
 
 """LangGraph workflow for the coaching institute agent."""
 
+import logging
+import time
 from pathlib import Path
 
-from langchain_core.messages import AIMessage, SystemMessage
+from langchain_core.messages import AIMessage, SystemMessage, ToolMessage
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import END, START, StateGraph
 from langgraph.prebuilt import ToolNode
@@ -13,12 +15,64 @@ from app.state import AgentState
 from app.tools import NEEDS_APPROVAL, TOOLS
 
 
+logger = logging.getLogger(__name__)
+
 SYSTEM_PROMPT = (
     Path(__file__).parent
     / "prompts"
     / "system.md"
 ).read_text(encoding="utf-8")
 
+
+# --------------------------------------------------
+# LLM RETRY HANDLING
+# --------------------------------------------------
+
+def invoke_with_retry(model, messages, max_attempts=2):
+    """
+    Retry temporary connection and timeout failures.
+
+    Uses exponential backoff:
+    Attempt 1 -> immediate
+    Attempt 2 -> wait 0.5 seconds
+    Attempt 3 -> wait 1 second
+
+    Only temporary connection-related failures are retried.
+    """
+
+    if not isinstance(max_attempts, int) or max_attempts < 1:
+        raise ValueError("max_attempts must be a positive integer.")
+
+    for attempt in range(max_attempts):
+
+        try:
+            return model.invoke(messages)
+
+        except (TimeoutError, ConnectionError):
+
+            if attempt == max_attempts - 1:
+                logger.exception(
+                    "LLM invocation failed after %s attempts.",
+                    max_attempts
+                )
+                raise
+
+            delay = 0.5 * (2 ** attempt)
+
+            logger.warning(
+                "Temporary LLM connection failure. "
+                "Retrying attempt %s of %s after %.1f seconds.",
+                attempt + 2,
+                max_attempts,
+                delay
+            )
+
+            time.sleep(delay)
+
+
+# --------------------------------------------------
+# GRAPH CONSTRUCTION
+# --------------------------------------------------
 
 def build_graph(llm=None, checkpointer=None):
 
@@ -29,10 +83,13 @@ def build_graph(llm=None, checkpointer=None):
     def agent(state: AgentState):
 
         try:
-            reply = model.invoke([
-                SystemMessage(content=SYSTEM_PROMPT),
-                *state["messages"]
-            ])
+            reply = invoke_with_retry(
+                model,
+                [
+                    SystemMessage(content=SYSTEM_PROMPT),
+                    *state["messages"]
+                ]
+            )
 
             return {
                 "messages": [reply],
@@ -46,7 +103,7 @@ def build_graph(llm=None, checkpointer=None):
 
         except Exception as error:
 
-            print("\nDEBUG ERROR:", repr(error))
+            logger.exception("Agent execution failed.")
 
             return {
                 "route_status": "error",
@@ -54,8 +111,10 @@ def build_graph(llm=None, checkpointer=None):
                 "messages": [
                     AIMessage(
                         content=(
-                            "I encountered an error. "
-                            "Please contact an admissions counsellor."
+                            "I encountered a temporary problem "
+                            "while processing your request. "
+                            "Please try again or contact an "
+                            "admissions counsellor."
                         )
                     )
                 ]
@@ -67,7 +126,12 @@ def build_graph(llm=None, checkpointer=None):
         if state.get("route_status") == "error":
             return END
 
-        last_message = state["messages"][-1]
+        messages = state.get("messages", [])
+
+        if not messages:
+            return END
+
+        last_message = messages[-1]
 
         if (
             isinstance(last_message, AIMessage)
@@ -131,8 +195,7 @@ def build_graph(llm=None, checkpointer=None):
                 "route_status": "waiting_for_approval"
             }
 
-        # Verify that the approval matches the exact
-        # action waiting for approval.
+        # Verify that approval matches the exact action.
         if (
             not pending_action
             or not current_action.get("id")
@@ -173,31 +236,30 @@ def build_graph(llm=None, checkpointer=None):
 
         return "tools"
 
-    # Create LangGraph state machine.
+    # --------------------------------------------------
+    # CREATE STATE GRAPH
+    # --------------------------------------------------
+
     workflow = StateGraph(AgentState)
 
     workflow.add_node("agent", agent)
     workflow.add_node("approval", approval)
     workflow.add_node("tools", ToolNode(TOOLS))
 
-    # Define graph entry.
     workflow.add_edge(START, "agent")
 
-    # Agent -> Approval or END.
     workflow.add_conditional_edges(
         "agent",
         route_after_agent,
         ["approval", END]
     )
 
-    # Approval -> Tools or END.
     workflow.add_conditional_edges(
         "approval",
         route_after_approval,
         ["tools", END]
     )
 
-    # Tool execution -> Agent.
     workflow.add_edge("tools", "agent")
 
     # Compile with memory checkpointing.
@@ -206,12 +268,18 @@ def build_graph(llm=None, checkpointer=None):
     )
 
 
+# --------------------------------------------------
+# MANUAL TERMINAL TESTING
+# --------------------------------------------------
+
 if __name__ == "__main__":
 
     from dotenv import load_dotenv
     from langchain_core.messages import HumanMessage
 
     load_dotenv()
+
+    logging.basicConfig(level=logging.INFO)
 
     graph = build_graph()
 
@@ -245,8 +313,10 @@ if __name__ == "__main__":
 
         if result.get("pending_action"):
 
+            pending_action = result["pending_action"]
+
             print("\nHuman approval required:")
-            print(result["pending_action"])
+            print(pending_action)
 
             decision = input(
                 "Approve action? (yes/no): "
@@ -262,21 +332,48 @@ if __name__ == "__main__":
 
                 result = graph.invoke(None, config)
 
-            else:
+            elif decision == "no":
+
+                # Close the pending tool call so it does not
+                # remain unresolved in conversation history.
+                graph.update_state(
+                    config,
+                    {
+                        "messages": [
+                            ToolMessage(
+                                content=(
+                                    "The human reviewer rejected "
+                                    "this action."
+                                ),
+                                tool_call_id=pending_action["id"]
+                            )
+                        ],
+                        "pending_action": None,
+                        "approved": False,
+                        "route_status": "cancelled"
+                    }
+                )
 
                 print("Action cancelled.")
+                continue
+
+            else:
+
+                print("Invalid decision. Enter yes or no.")
                 continue
 
         # Display clean text instead of Python content blocks.
         content = result["messages"][-1].content
 
         if isinstance(content, list):
+
             text_response = "\n".join(
                 block["text"]
                 for block in content
                 if isinstance(block, dict)
                 and block.get("type") == "text"
             )
+
         else:
             text_response = content
 

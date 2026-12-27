@@ -11,21 +11,53 @@ from langchain_core.tools import tool
 DATA_FILE = Path(__file__).resolve().parents[2] / "data" / "sample.json"
 
 
+
 def _records() -> list[dict]:
-    if not DATA_FILE.exists():
+    """Load sample records safely."""
+
+    try:
+        records = json.loads(
+            DATA_FILE.read_text(encoding="utf-8")
+        )
+    except (FileNotFoundError, OSError, json.JSONDecodeError):
         return []
-    return json.loads(DATA_FILE.read_text(encoding="utf-8"))
+
+    if not isinstance(records, list):
+        return []
+
+    return [
+        record for record in records
+        if isinstance(record, dict)
+    ]
+
 
 
 @tool
 def lookup_record(query: str) -> str:
-    """Find records whose name or city contains the query. Returns at most 5 matches as JSON."""
-    q = query.strip().lower()
-    if not q:
-        return "[]"
-    hits = [r for r in _records() if q in r.get("name", "").lower() or q in r.get("city", "").lower()]
-    return json.dumps(hits[:5], ensure_ascii=False)
+    """Find records whose name or city contains the query."""
 
+    if not isinstance(query, str):
+        return "[]"
+
+    q = query.strip().lower()
+
+    if not q or len(q) > 200:
+        return "[]"
+
+    hits = []
+
+    for record in _records():
+
+        name = str(record.get("name", "")).lower()
+        city = str(record.get("city", "")).lower()
+
+        if q in name or q in city:
+            hits.append(record)
+
+        if len(hits) >= 5:
+            break
+
+    return json.dumps(hits, ensure_ascii=False)
 
 @tool
 def send_message(to: str, text: str) -> str:
