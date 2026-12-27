@@ -1,40 +1,145 @@
 
 from fastapi.testclient import TestClient
 
+import app.api as api_module
+
 from app.api import app
 from app.graph import build_graph
 from app.llm import OfflineLLM
 
-# Use a deterministic offline model for automated API tests.
-# This prevents tests from depending on Gemini responses.
-import app.api as api_module
 
+# Use OfflineLLM so tests do not require a Gemini API key.
 api_module.graph = build_graph(OfflineLLM())
 
 client = TestClient(app)
 
 
 def test_health():
-    assert client.get("/health").json() == {"ok": True}
+
+    response = client.get("/health")
+
+    assert response.status_code == 200
+    assert response.json() == {"ok": True}
+
+
+def test_web_chat_page():
+
+    response = client.get("/")
+
+    assert response.status_code == 200
+    assert "Coaching Institute AI Assistant" in response.text
+    assert 'id="message"' in response.text
+    assert 'id="send"' in response.text
 
 
 def test_chat_and_approve():
-    r = client.post(
+
+    response = client.post(
         "/chat",
         json={
-            "thread_id": "api1",
+            "thread_id": "api-approve-test",
             "message": "send Asha: meeting at 5"
         }
-    ).json()
+    )
 
-    assert r["pending_action"]["name"] == "send_message"
+    assert response.status_code == 200
 
-    r = client.post(
+    data = response.json()
+
+    assert data["pending_action"]["name"] == "send_message"
+    assert data["route_status"] == "waiting_for_approval"
+
+    response = client.post(
         "/approve",
         json={
-            "thread_id": "api1",
+            "thread_id": "api-approve-test",
             "approve": True
         }
-    ).json()
+    )
 
-    assert "(demo) message to Asha" in r["reply"]
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert "(demo) message to Asha" in data["reply"]
+    assert data["pending_action"] is None
+
+
+def test_reject_pending_action():
+
+    response = client.post(
+        "/chat",
+        json={
+            "thread_id": "api-reject-test",
+            "message": "send Ravi: Your demo is scheduled"
+        }
+    )
+
+    assert response.status_code == 200
+    assert response.json()["pending_action"] is not None
+
+    response = client.post(
+        "/approve",
+        json={
+            "thread_id": "api-reject-test",
+            "approve": False
+        }
+    )
+
+    assert response.status_code == 200
+    assert response.json()["pending_action"] is None
+    assert response.json()["route_status"] == "cancelled"
+
+
+def test_approval_without_pending_action():
+
+    response = client.post(
+        "/approve",
+        json={
+            "thread_id": "no-pending-action",
+            "approve": True
+        }
+    )
+
+    assert response.status_code == 409
+
+
+def test_chat_rejects_empty_message():
+
+    response = client.post(
+        "/chat",
+        json={
+            "thread_id": "empty-message-test",
+            "message": " "
+        }
+    )
+
+    assert response.status_code == 422
+
+
+def test_chat_rejects_missing_thread():
+
+    response = client.post(
+        "/chat",
+        json={
+            "thread_id": "",
+            "message": "Hello"
+        }
+    )
+
+    assert response.status_code == 422
+
+
+def test_normal_chat():
+
+    response = client.post(
+        "/chat",
+        json={
+            "thread_id": "normal-chat-test",
+            "message": "Hello"
+        }
+    )
+
+    assert response.status_code == 200
+    assert response.json()["reply"]
+    assert response.json()["pending_action"] is None
