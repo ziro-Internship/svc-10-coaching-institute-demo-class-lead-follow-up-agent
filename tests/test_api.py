@@ -143,3 +143,54 @@ def test_normal_chat():
     assert response.status_code == 200
     assert response.json()["reply"]
     assert response.json()["pending_action"] is None
+
+
+
+def test_approval_rejected_when_no_action_is_pending():
+
+    response = client.post(
+        "/approve",
+        json={
+            "thread_id": "duplicate-approval-test",
+            "approve": True
+        }
+    )
+
+    assert response.status_code == 409
+
+
+def test_chat_rejects_oversized_message():
+
+    response = client.post(
+        "/chat",
+        json={
+            "thread_id": "large-message-test",
+            "message": "A" * 4001
+        }
+    )
+
+    assert response.status_code == 422
+
+
+def test_chat_handles_unexpected_graph_error(monkeypatch):
+
+    def failing_graph(*args, **kwargs):
+        raise RuntimeError("Internal test error")
+
+    monkeypatch.setattr(
+        api_module, "graph",
+        type("FailingGraph", (), {
+            "invoke": staticmethod(failing_graph)
+        })()
+    )
+
+    response = client.post(
+        "/chat",
+        json={
+            "thread_id": "api-error-test",
+            "message": "Hello"
+        }
+    )
+
+    assert response.status_code == 503
+    assert "temporarily unavailable" in response.json()["detail"]
