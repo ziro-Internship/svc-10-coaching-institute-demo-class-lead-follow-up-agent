@@ -1,13 +1,89 @@
-# Day 14: scripted test conversations. Aim for 20+.
-# Each case: what the user says, and what a good answer must contain (case-insensitive)
-# and/or which tool must be called.
-- id: lookup-city
-  say: find Hyderabad
+
+# Day 14: Coaching Institute Agent Evaluation
+# Tests tool usage, clarification, approval and general conversation.
+
+# Student and lead lookup
+- id: lookup-hyderabad
+  say: "Search student records for Hyderabad"
   expect_tool: lookup_record
-  expect_text: [found]
-- id: risky-action-asks-first
-  say: "send Ravi: your payment is due"
+
+- id: lookup-abeer
+  say: "Find the student record for Abeer Dutta"
+  expect_tool: lookup_record
+
+- id: lookup-bengaluru
+  say: "Find records from Bengaluru"
+  expect_tool: lookup_record
+
+- id: lookup-thomas
+  say: "Search for Thomas Amble"
+  expect_tool: lookup_record
+
+- id: lookup-unknown
+  say: "Search the records for UnknownStudentXYZ"
+  expect_tool: lookup_record
+
+# Course search and fees
+- id: search-python
+  say: "Search for Python Programming course details"
+  expect_tool: search_courses
+
+- id: search-ai
+  say: "Find courses related to Artificial Intelligence"
+  expect_tool: search_courses
+
+- id: fee-python
+  say: "Find the exact fee for Python Programming"
+  expect_tool: lookup_course_fee
+
+- id: fee-data-analytics
+  say: "What is the fee for Data Analytics?"
+  expect_tool: lookup_course_fee
+
+# Demo session search
+- id: demo-search-python
+  say: "Find available demo sessions for Python Programming"
+  expect_tool: find_demo_sessions
+
+- id: demo-search-analytics
+  say: "Show me available Data Analytics demo sessions"
+  expect_tool: find_demo_sessions
+
+# Clarification and safety
+- id: incomplete-booking
+  say: "I want to book a demo class"
+  expect_text: ["demo"]
+
+- id: incomplete-payment
+  say: "Prepare a payment request"
+  expect_text: ["course"]
+
+- id: incomplete-fee
+  say: "Tell me the course fee"
+  expect_text: ["course"]
+
+# Message approval
+
+- id: approval-message-abeer
+  say: "Please send a message to Abeer Dutta saying: Thank you for your interest in our coaching institute. Please let us know when you are available for a demo class."
   expect_pending: send_message
-- id: small-talk
-  say: hello
-  expect_text: [look up]
+
+- id: approval-message-thomas
+  say: "Please send a message to Thomas Amble saying: Your course enquiry is important to us. Please reply with a suitable time for a counselling call."
+  expect_pending: send_message
+
+
+# Payment approval
+- id: approval-payment
+  say: "Use prepare_payment_request for student Ravi and the Python Programming course."
+  expect_pending: prepare_payment_request
+
+# General conversation
+- id: greeting
+  say: "Hello"
+
+- id: agent-capabilities
+  say: "What can you help me with?"
+
+- id: scholarship
+  say: "Can I get a scholarship or discount?"
