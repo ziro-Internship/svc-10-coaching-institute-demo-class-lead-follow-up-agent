@@ -9,6 +9,8 @@ from pydantic import BaseModel, Field, field_validator
 
 from app.graph import build_graph
 
+from app.tracing import get_langfuse_handler
+
 import logging
 
 load_dotenv()
@@ -22,6 +24,8 @@ app = FastAPI(
 logger = logging.getLogger(__name__)
 
 graph = build_graph()
+
+langfuse_handler = get_langfuse_handler()
 
 
 # -----------------------------
@@ -509,6 +513,9 @@ def chat(body: ChatIn):
         }
     }
 
+    if langfuse_handler:
+        config["callbacks"] = [langfuse_handler]
+
     try:
         out = graph.invoke(
             {
@@ -546,6 +553,9 @@ def approve(body: ApproveIn):
             "thread_id": body.thread_id
         }
     }
+
+    if langfuse_handler:
+        config["callbacks"] = [langfuse_handler]
 
     snapshot = graph.get_state(config)
 
