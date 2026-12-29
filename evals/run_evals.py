@@ -1,5 +1,5 @@
 
-"""Day 14: Run scripted conversations using the configured LLM.
+"""Day 14-15: Run scripted conversations using the configured LLM.
 
 Run:
     python evals/run_evals.py
@@ -16,13 +16,16 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from app.graph import build_graph  # noqa: E402
+from app.tracing import (  # noqa: E402
+    get_langfuse_handler,
+    flush_langfuse,
+)
 
 
 def check(case: dict, out: dict) -> list[str]:
     """Check whether an evaluation conversation meets expectations."""
 
     problems = []
-
     messages = out.get("messages", [])
 
     if not messages:
@@ -63,7 +66,7 @@ def check(case: dict, out: dict) -> list[str]:
             f"Expected tool '{expected_tool}' was not called"
         )
 
-    # Check whether the agent is waiting for human approval.
+    # Check human approval.
     expected_pending = case.get("expect_pending")
 
     if expected_pending:
@@ -104,6 +107,14 @@ def main() -> int:
     # Initialize the agent after loading .env.
     graph = build_graph()
 
+    # Initialize optional Langfuse tracing.
+    langfuse_handler = get_langfuse_handler()
+
+    if langfuse_handler:
+        print("Langfuse tracing: Enabled")
+    else:
+        print("Langfuse tracing: Disabled")
+
     rows = []
     passed = 0
     failed = 0
@@ -111,18 +122,26 @@ def main() -> int:
     print(f"\nTotal evaluation cases: {len(cases)}\n")
 
     for index, case in enumerate(cases, start=1):
-
         case_id = case.get("id", f"case-{index}")
 
         try:
-            if not isinstance(case.get("say"), str) or not case["say"].strip():
-                raise ValueError("Test conversation is empty or invalid")
+            if (
+                not isinstance(case.get("say"), str)
+                or not case["say"].strip()
+            ):
+                raise ValueError(
+                    "Test conversation is empty or invalid"
+                )
 
             config = {
                 "configurable": {
                     "thread_id": f"eval-{case_id}"
                 }
             }
+
+            # Attach Langfuse callback when configured.
+            if langfuse_handler:
+                config["callbacks"] = [langfuse_handler]
 
             # Run the conversation through the agent.
             out = graph.invoke(
@@ -131,7 +150,7 @@ def main() -> int:
                         HumanMessage(content=case["say"])
                     ]
                 },
-                config
+                config,
             )
 
             problems = check(case, out)
@@ -155,6 +174,14 @@ def main() -> int:
         rows.append(
             f"| {case_id} | {status} | {notes} |"
         )
+
+    # Flush pending Langfuse traces.
+    if langfuse_handler:
+        try:
+            flush_langfuse()
+            print("\nLangfuse traces flushed successfully.")
+        except Exception as error:
+            print(f"\nWarning: Could not flush Langfuse: {error}")
 
     total = len(cases)
     rate = round((passed / total) * 100, 2)
@@ -180,6 +207,7 @@ def main() -> int:
         "",
         "- LLM: Selected through LLM_MODEL environment variable",
         "- Framework: LangGraph",
+        "- Tracing: Langfuse (optional)",
         "- Evaluation method: Scripted conversations",
         "- Approval checks: Enabled where specified",
         "",

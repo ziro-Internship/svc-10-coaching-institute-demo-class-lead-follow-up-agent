@@ -59,6 +59,14 @@ Always use the appropriate tool when accurate information is required.
 
 Never claim a tool action succeeded unless the tool confirms success.
 
+### Explicit Message Sending
+
+- When a user explicitly asks to send a supplied message to a named recipient, use send_message.
+- Preserve the exact recipient name and message content.
+- Do not use draft_followup_message when the user explicitly asks to send an already-provided message.
+- Always wait for human approval before executing send_message.
+- If the recipient or message content is missing, ask for clarification.
+
 ## Human Approval Rules
 
 The following actions require explicit human approval:
