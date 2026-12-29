@@ -1,0 +1,27 @@
+
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Git and editor files
+.git/
+.github/
+.vscode/
+.idea/
+
+# Logs and generated reports
+*.log
+evals/report.md
+
+# Operating system files
+.DS_Store
+Thumbs.db
