@@ -1,11 +1,21 @@
-# Day 17: everything that changes from one business to the next lives here, not in code.
-client_name: Demo Client
-business_type: <e.g. college, restaurant, hostel, clinic>
-city: Hyderabad
-language: en
-timezone: Asia/Kolkata
+# Default client configuration - Day 17
+
+client_name: "BrightPath Coaching Institute"
+
+business_type: "coaching_institute"
+
+city: "Hyderabad"
+
+language: "English"
+
+timezone: "Asia/Kolkata"
+
 contact_hours: "09:00-21:00"
-currency: INR
-# Actions that always need a human "yes" first
+
+currency: "INR"
+
+# Actions that require human approval
 needs_approval:
   - send_message
+  - book_demo_session
+  - prepare_payment_request

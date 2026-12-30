@@ -1,0 +1,21 @@
+
+# Second client configuration - Day 17 swap test
+
+client_name: "NorthStar Learning Academy"
+
+business_type: "coaching_institute"
+
+city: "Bengaluru"
+
+language: "English"
+
+timezone: "Asia/Kolkata"
+
+contact_hours: "08:30-20:00"
+
+currency: "INR"
+
+needs_approval:
+  - send_message
+  - book_demo_session
+  - prepare_payment_request
