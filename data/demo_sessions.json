@@ -178,7 +178,7 @@
   {
     "session_id": "DEM017",
     "course_id": "CRS006",
-    "session_date": "2026-12-23",
+    "session_date": "2026-12-31",
     "start_time": "14:00:00",
     "end_time": "15:00:00",
     "instructor_name": "Qasim Handa",
@@ -211,7 +211,7 @@
   {
     "session_id": "DEM020",
     "course_id": "CRS007",
-    "session_date": "2026-12-24",
+    "session_date": "2026-12-31",
     "start_time": "14:00:00",
     "end_time": "15:00:00",
     "instructor_name": "Utkarsh Patel",
@@ -299,7 +299,7 @@
   {
     "session_id": "DEM028",
     "course_id": "CRS010",
-    "session_date": "2026-12-21",
+    "session_date": "2026-12-31",
     "start_time": "10:00:00",
     "end_time": "11:00:00",
     "instructor_name": "Dhruv Rattan",
@@ -310,7 +310,7 @@
   {
     "session_id": "DEM029",
     "course_id": "CRS010",
-    "session_date": "2026-12-24",
+    "session_date": "2026-12-31",
     "start_time": "14:00:00",
     "end_time": "15:00:00",
     "instructor_name": "Ethan Bera",
@@ -321,7 +321,7 @@
   {
     "session_id": "DEM030",
     "course_id": "CRS010",
-    "session_date": "2026-12-27",
+    "session_date": "2026-12-31",
     "start_time": "16:00:00",
     "end_time": "17:00:00",
     "instructor_name": "Manthan Modi",

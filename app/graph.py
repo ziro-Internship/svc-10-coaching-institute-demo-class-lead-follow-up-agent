@@ -14,6 +14,10 @@ from app.llm import get_llm
 from app.state import AgentState
 from app.tools import NEEDS_APPROVAL, TOOLS
 
+from app.client_config import (
+    load_client_config,
+    render_client_context
+)
 
 logger = logging.getLogger(__name__)
 
@@ -74,7 +78,23 @@ def invoke_with_retry(model, messages, max_attempts=2):
 # GRAPH CONSTRUCTION
 # --------------------------------------------------
 
-def build_graph(llm=None, checkpointer=None):
+def build_graph(llm=None,
+                checkpointer=None,
+                client_config_path=None):
+    # Load the active client's configuration.
+    client_config = load_client_config(client_config_path)
+
+    # Add client-specific information to the system prompt.
+    system_prompt = render_client_context(
+        SYSTEM_PROMPT,
+        client_config
+    )
+
+    # Preserve mandatory approval guardrails.
+    needs_approval = (
+        set(NEEDS_APPROVAL)
+        | set(client_config.get("needs_approval", []))
+    )
 
     # Initialize the LLM and connect available tools.
     model = (llm or get_llm()).bind_tools(TOOLS)
@@ -86,7 +106,7 @@ def build_graph(llm=None, checkpointer=None):
             reply = invoke_with_retry(
                 model,
                 [
-                    SystemMessage(content=SYSTEM_PROMPT),
+                    SystemMessage(content=system_prompt),
                     *state["messages"]
                 ]
             )
@@ -151,7 +171,7 @@ def build_graph(llm=None, checkpointer=None):
         risky_calls = [
             call
             for call in tool_calls
-            if call["name"] in NEEDS_APPROVAL
+            if call["name"] in needs_approval
         ]
 
         pending_action = state.get("pending_action")
